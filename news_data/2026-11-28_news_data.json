@@ -1,0 +1,257 @@
+{
+  "date": "2026-11-28",
+  "hacker_news": [
+    {
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "score": 454,
+      "by": "DeepLogin",
+      "time": "2026-11-28T11:51:27",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "score": 496,
+      "by": "abedelez",
+      "time": "2026-11-28T10:37:40",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Physics Breakthrough Simulator",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "score": 80,
+      "by": "machinerychorus",
+      "time": "2026-11-28T14:52:45",
+      "source": "Hacker News"
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "score": 137,
+      "by": "homarp",
+      "time": "2026-11-28T11:57:04",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "score": 87,
+      "by": "tosh",
+      "time": "2026-11-28T15:55:54",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "score": 99,
+      "by": "BaudouinVH",
+      "time": "2026-11-28T12:50:15",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Essential Reading in the Age of Math 2.0",
+      "url": "https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/",
+      "score": 11,
+      "by": "digital55",
+      "time": "2026-11-25T13:56:50",
+      "source": "Hacker News"
+    },
+    {
+      "title": "10x faster than Spark on a laptop",
+      "url": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
+      "score": 7,
+      "by": "techgopal",
+      "time": "2026-11-28T16:48:03",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "score": 785,
+      "by": "nolist_policy",
+      "time": "2026-11-28T11:42:26",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Diablo II",
+      "url": "https://www.filfre.net/2026/11/diablo-ii/",
+      "score": 139,
+      "by": "doppp",
+      "time": "2026-11-28T09:54:19",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "url": "https://unkernel.dev",
+      "score": 497,
+      "by": "nreece",
+      "time": "2026-11-28T03:19:20",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Knuth: Moratorium on Error Reports",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "score": 346,
+      "by": "ultraficial",
+      "time": "2026-11-28T03:49:21",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Loom seamlessly combines weaving, knitting and braiding",
+      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "score": 237,
+      "by": "PaulHoule",
+      "time": "2026-11-24T18:10:45",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "score": 44,
+      "by": "RiccardoSottini",
+      "time": "2026-11-28T14:09:39",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "score": 531,
+      "by": "ComputedCamp995",
+      "time": "2026-11-27T23:06:29",
+      "source": "Hacker News"
+    },
+    {
+      "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
+      "url": "https://github.com/MVS-sysgen/sysgen",
+      "score": 25,
+      "by": "emersonrsantos",
+      "time": "2026-11-28T13:17:39",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Comprehensive Guide to Encrypted Inference with Tees",
+      "url": "https://trynito.ai/blog/encrypted-inference-tees",
+      "score": 16,
+      "by": "richrines",
+      "time": "2026-11-26T01:28:40",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Skala by Bjango",
+      "url": "https://bjango.com/mac/skala/",
+      "score": 24,
+      "by": "qzervaas",
+      "time": "2026-11-24T19:45:06",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Balatro Timeline",
+      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
+      "score": 503,
+      "by": "sheepscreek",
+      "time": "2026-11-26T17:20:27",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Civet: TypeScript superset that favors more types and less typing",
+      "url": "https://github.com/DanielXMoore/Civet",
+      "score": 3,
+      "by": "nateb2022",
+      "time": "2026-11-28T00:12:12",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "stars": 481925,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 481925
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 334636,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 334636
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 312305,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 312305
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 288353,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 288353
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 236601,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 236601
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 200639,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 200639
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194691,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194691
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 154520,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 154520
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 143518,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 143518
+    },
+    {
+      "title": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+      "stars": 142865,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 142865
+    }
+  ]
+}

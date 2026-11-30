@@ -1,0 +1,257 @@
+{
+  "date": "2026-11-30",
+  "hacker_news": [
+    {
+      "title": "Behringer shuts down its German development center after 37 Years",
+      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+      "score": 126,
+      "by": "mobilio",
+      "time": "2026-11-30T20:35:08",
+      "source": "Hacker News"
+    },
+    {
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "score": 101,
+      "by": "Vxtzq",
+      "time": "2026-11-30T19:48:01",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "score": 400,
+      "by": "aklein",
+      "time": "2026-11-30T15:41:36",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "score": 719,
+      "by": "rreyes1979",
+      "time": "2026-11-30T12:24:47",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "score": 73,
+      "by": "adamkurkiewicz",
+      "time": "2026-11-30T19:38:04",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+      "score": 90,
+      "by": "mfrw",
+      "time": "2026-11-30T18:56:37",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "score": 444,
+      "by": "umjunsik132",
+      "time": "2026-11-30T13:00:19",
+      "source": "Hacker News"
+    },
+    {
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "score": 143,
+      "by": "ersinesen",
+      "time": "2026-11-30T18:11:45",
+      "source": "Hacker News"
+    },
+    {
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "score": 254,
+      "by": "denysvitali",
+      "time": "2026-11-30T13:35:52",
+      "source": "Hacker News"
+    },
+    {
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "score": 120,
+      "by": "lumpa",
+      "time": "2026-11-30T15:52:05",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A 5090 has more transistors than existed on the planet in 1972",
+      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "score": 245,
+      "by": "piyh",
+      "time": "2026-11-30T18:28:15",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "url": "https://devicedaw.github.io/",
+      "score": 35,
+      "by": "devicedaw",
+      "time": "2026-11-30T19:18:14",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+      "score": 238,
+      "by": "theanonymousone",
+      "time": "2026-11-30T19:15:22",
+      "source": "Hacker News"
+    },
+    {
+      "title": "iOS on iPod Nano",
+      "url": "https://github.com/nfzerox/iOSOniPodNano",
+      "score": 109,
+      "by": "msephton",
+      "time": "2026-11-28T14:54:24",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "score": 405,
+      "by": "DrDeadCrash",
+      "time": "2026-11-30T12:15:41",
+      "source": "Hacker News"
+    },
+    {
+      "title": "TrenTorch: Learn machine learning by building it",
+      "url": "https://trentorch.com/",
+      "score": 8,
+      "by": "auraham",
+      "time": "2026-11-30T05:25:11",
+      "source": "Hacker News"
+    },
+    {
+      "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+      "url": "https://github.com/maam00/fujikit",
+      "score": 47,
+      "by": "maam00",
+      "time": "2026-11-30T18:08:05",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "score": 268,
+      "by": "josefinaspidlen",
+      "time": "2026-11-30T13:15:32",
+      "source": "Hacker News"
+    },
+    {
+      "title": "How we got RCE in ARTEX",
+      "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
+      "score": 65,
+      "by": "security_aaudit",
+      "time": "2026-11-30T17:30:06",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "score": 106,
+      "by": "mariuz",
+      "time": "2026-11-30T16:45:17",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "stars": 484698,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 484698
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 336358,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 336358
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 313609,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 313609
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 289225,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 289225
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 237513,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 237513
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 202220,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 202220
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194688,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194688
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 155415,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 155415
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 147193,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 147193
+    },
+    {
+      "title": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+      "stars": 143111,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 143111
+    }
+  ]
+}

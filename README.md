@@ -1,5 +1,5 @@
 <!-- NEWS_START -->
-# 📰 每日热点汇总 (2026-11-29 17:26:50 UTC)
+# 📰 每日热点汇总 (2026-11-30 21:59:11 UTC)
 
 > 数据来源: Hacker News 热榜 + GitHub 热门仓库
 
@@ -7,21 +7,21 @@
 
 | 排名 | 标题 | ⭐ 热度 | 发布者 |
 |------|------|---------|--------|
-| 1 | [Google Antigravity ACP using "custom-agent" consumes 4x quot...](https://github.com/google-antigravity/antigravity-cli/issues/1890) | 447 | bloopernova |
-| 2 | [Your family should have a shared two-factor authentication c...](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) | 159 | robin_reala |
-| 3 | [Perplexity and Cloudflare Decision Models Carry China Bias](https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias) | 56 | mishana4life |
-| 4 | [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) | 114 | frostbyte7 |
-| 5 | [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581) | 462 | tarr11 |
-| 6 | [Claude can directly insert backdoors in VLMs using weight-sp...](https://arxiv.org/abs/2611.27425) | 5 | hvp1621 |
-| 7 | [Disk Utility needs loving care and attention](https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/) | 115 | zdw |
-| 8 | [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas) | 77 | bpierre |
-| 9 | [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html) | 11 | wanderingjew |
-| 10 | [A portable SCTP userland stack](https://github.com/sctplab/usrsctp) | 10 | mococa |
-| 11 | [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing) | 93 | v3gas |
-| 12 | [Nvidia Seeded Pirated Books and Shared Them with Adobe, Auth...](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) | 34 | DeepLogin |
-| 13 | [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All Y...](https://arxiv.org/abs/2609.37693) | 181 | peter_d_sherman |
-| 14 | [Get a Cable Modem Go to Jail (1999)](http://telecom.csail.mit.edu/judy-sammel.html) | 135 | romania1 |
-| 15 | [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) | 431 | ChrisArchitect |
+| 1 | [Behringer shuts down its German development center after 37 ...](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html) | 126 | mobilio |
+| 2 | [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) | 101 | Vxtzq |
+| 3 | [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277) | 400 | aklein |
+| 4 | [Nvdriver is a clean-room, open-source Rust Linux kernel driv...](https://github.com/QuixiAI/nvdriver) | 719 | rreyes1979 |
+| 5 | [Quantum Quasi-polynomial algorithms for lattice problems](https://scottaaronson.blog/?p=10405) | 73 | adamkurkiewicz |
+| 6 | [Netflix Turns Low-Fidelity Media into Production-Grade HDR w...](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da) | 90 | mfrw |
+| 7 | [I built an LLM where Gemini 4 wrote the initial weights as c...](https://weights-as-code.pages.dev/) | 444 | umjunsik132 |
+| 8 | [DoorDash reduced LLM search costs by 98% without losing accu...](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) | 143 | ersinesen |
+| 9 | [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) | 254 | denysvitali |
+| 10 | [US public sector cyberdefenders can find vulnerabilities wit...](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud) | 120 | lumpa |
+| 11 | [A 5090 has more transistors than existed on the planet in 19...](https://piyh.github.io/transistor-history-vs-flagship-devices/) | 245 | piyh |
+| 12 | [Show HN: Device, a free open-source DAW for Mac, Windows and...](https://devicedaw.github.io/) | 35 | devicedaw |
+| 13 | [Philip Emanuel Weidmann, developer of Heretic, found dead](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/) | 238 | theanonymousone |
+| 14 | [iOS on iPod Nano](https://github.com/nfzerox/iOSOniPodNano) | 109 | msephton |
+| 15 | [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0) | 405 | DrDeadCrash |
 
 ---
 
@@ -29,20 +29,20 @@
 
 | 项目 | 描述 | ⭐ Stars | 语言 |
 |------|------|---------|------|
-| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything with agents, f... | 483063 | TypeScript |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 335372 | Shell |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 312848 | JavaScript |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 288714 | TypeScript |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 237077 | None |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 201274 | JavaScript |
-| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194703 | Rust |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 154892 | Python |
-| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 144831 | TypeScript |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | Use Garry Tan's exact Claude Code setup:... | 142992 | TypeScript |
+| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything with agents, f... | 484698 | TypeScript |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 336358 | Shell |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 313609 | JavaScript |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 289225 | TypeScript |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 237513 | None |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 202220 | JavaScript |
+| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194688 | Rust |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 155415 | Python |
+| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 147193 | TypeScript |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Use Garry Tan's exact Claude Code setup:... | 143111 | TypeScript |
 
 <!-- NEWS_END -->
 <!-- COMPANY_SEARCH_START -->
-## 🏢 公司员工追踪 (2026-11-29 17:26:46 UTC)
+## 🏢 公司员工追踪 (2026-11-30 21:59:08 UTC)
 
 ### Google
 

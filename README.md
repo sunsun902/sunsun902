@@ -1,5 +1,5 @@
 <!-- NEWS_START -->
-# 📰 每日热点汇总 (2026-11-30 21:59:11 UTC)
+# 📰 每日热点汇总 (2026-12-02 06:34:36 UTC)
 
 > 数据来源: Hacker News 热榜 + GitHub 热门仓库
 
@@ -7,21 +7,21 @@
 
 | 排名 | 标题 | ⭐ 热度 | 发布者 |
 |------|------|---------|--------|
-| 1 | [Behringer shuts down its German development center after 37 ...](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html) | 126 | mobilio |
-| 2 | [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) | 101 | Vxtzq |
-| 3 | [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277) | 400 | aklein |
-| 4 | [Nvdriver is a clean-room, open-source Rust Linux kernel driv...](https://github.com/QuixiAI/nvdriver) | 719 | rreyes1979 |
-| 5 | [Quantum Quasi-polynomial algorithms for lattice problems](https://scottaaronson.blog/?p=10405) | 73 | adamkurkiewicz |
-| 6 | [Netflix Turns Low-Fidelity Media into Production-Grade HDR w...](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da) | 90 | mfrw |
-| 7 | [I built an LLM where Gemini 4 wrote the initial weights as c...](https://weights-as-code.pages.dev/) | 444 | umjunsik132 |
-| 8 | [DoorDash reduced LLM search costs by 98% without losing accu...](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) | 143 | ersinesen |
-| 9 | [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) | 254 | denysvitali |
-| 10 | [US public sector cyberdefenders can find vulnerabilities wit...](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud) | 120 | lumpa |
-| 11 | [A 5090 has more transistors than existed on the planet in 19...](https://piyh.github.io/transistor-history-vs-flagship-devices/) | 245 | piyh |
-| 12 | [Show HN: Device, a free open-source DAW for Mac, Windows and...](https://devicedaw.github.io/) | 35 | devicedaw |
-| 13 | [Philip Emanuel Weidmann, developer of Heretic, found dead](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/) | 238 | theanonymousone |
-| 14 | [iOS on iPod Nano](https://github.com/nfzerox/iOSOniPodNano) | 109 | msephton |
-| 15 | [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0) | 405 | DrDeadCrash |
+| 1 | [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) | 1281 | mtw14 |
+| 2 | [TinyGo 0.45.0 Released](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0) | 67 | iaaan |
+| 3 | [Code-driven AI illustrations are more useful than images fro...](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) | 103 | gmays |
+| 4 | [OpenMono: The open-source mono font](https://openmono.com/) | 85 | hn-aarvin |
+| 5 | [Cognitive Surrender – Addyosmani.com](https://addyosmani.com/blog/cognitive-surrender/) | 42 | JohnBerryman |
+| 6 | [Advent of Code 2026](https://adventofcode.com/) | 470 | saisundar |
+| 7 | [Bacteria linked to inflammatory bowel disease identified wit...](https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers) | 218 | gmays |
+| 8 | [Michael Levin's "Platonic Space Hypothesis" aims to explain ...](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/) | 163 | ivell |
+| 9 | [Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0) | 534 | burntsushi |
+| 10 | [Microcontrôland: A fictional country simulated by 7 ESP32 mi...](https://www.microcontroland.org/en/projet.html) | 31 | dverlaeckt80 |
+| 11 | [ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live) | 294 | pfraze |
+| 12 | [Repository Is Maintained by the New Official Heretic Communi...](https://github.com/Vinay-Umrethe/heretic) | 105 | jacquesm |
+| 13 | [Cryptopocalypse](https://www.argmin.net/p/cryptopocalypse) | 562 | _delirium |
+| 14 | [Can we stop with the vulnerability fear, uncertainty and dou...](https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/) | 208 | infosecau |
+| 15 | [Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)](https://caveman.so/news/introducing-caveling-2-mini) | 113 | cobychapple |
 
 ---
 
@@ -29,20 +29,20 @@
 
 | 项目 | 描述 | ⭐ Stars | 语言 |
 |------|------|---------|------|
-| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything with agents, f... | 484698 | TypeScript |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 336358 | Shell |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 313609 | JavaScript |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 289225 | TypeScript |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 237513 | None |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 202220 | JavaScript |
-| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194688 | Rust |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 155415 | Python |
-| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 147193 | TypeScript |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | Use Garry Tan's exact Claude Code setup:... | 143111 | TypeScript |
+| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything with agents, f... | 486403 | TypeScript |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 337332 | Shell |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 314730 | JavaScript |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 289870 | TypeScript |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 237886 | None |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 203138 | JavaScript |
+| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194678 | Rust |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 155992 | Python |
+| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 150084 | TypeScript |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Ship agent-written code you can trust: r... | 143211 | TypeScript |
 
 <!-- NEWS_END -->
 <!-- COMPANY_SEARCH_START -->
-## 🏢 公司员工追踪 (2026-11-30 21:59:08 UTC)
+## 🏢 公司员工追踪 (2026-12-02 06:34:33 UTC)
 
 ### Google
 

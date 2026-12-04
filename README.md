@@ -1,5 +1,5 @@
 <!-- NEWS_START -->
-# 📰 每日热点汇总 (2026-12-03 10:59:43 UTC)
+# 📰 每日热点汇总 (2026-12-04 17:43:45 UTC)
 
 > 数据来源: Hacker News 热榜 + GitHub 热门仓库
 
@@ -7,21 +7,21 @@
 
 | 排名 | 标题 | ⭐ 热度 | 发布者 |
 |------|------|---------|--------|
-| 1 | [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org) | 139 | tastyface |
-| 2 | [NSA advises immediate transition to post-quantum cryptograph...](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | 2314 | intunderflow |
-| 3 | [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries...](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) | 827 | cpach |
-| 4 | [Show HN: misa77 – Up to 3x faster decompression than zstd, w...](https://github.com/welcome-to-the-sunny-side/misa77/tree/main) | 42 | nonadhocproblem |
-| 5 | [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) | 933 | jvdheyden |
-| 6 | [Free weekly UK online supermarket shelf-price index (CC BY 4...](https://data.yappman.com/shelf-price-index/) | 7 | yappman |
-| 7 | [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/) | 171 | ronyw7 |
-| 8 | [The E-ink Computing Challenge](https://riddle.press/the-e-ink-computing-challenge/) | 186 | wilabroard |
-| 9 | [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me) | 520 | vishnugupta |
-| 10 | [HTML esoterica – en-GB vs. en_GB](https://www.htmhell.dev/adventcalendar/2026/1/) | 74 | edent |
-| 11 | [Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) | 477 | jonbaer |
-| 12 | [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/) | 357 | thomasm6m6 |
-| 13 | [Memory Safety for Skeptics – Queue](https://queue.acm.org/doi/10.1145/3773095) | 17 | rbanffy |
-| 14 | [Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufa...](https://jiga.io/about-us/) | 1 | grmmph |
-| 15 | [After a year of tinkering, my factory is finally running smo...](https://twitter.com/Steve_Yegge/status/2127977854944288923) | 227 | flimp |
+| 1 | [Did AI rediscover a cryptographic attack NSA had known since...](https://an.dywa.ng/ecc.html) | 242 | cbeuw |
+| 2 | [CleanYourTV: Remove Ads and Bloat from Android TV and Google...](https://cleanyour.tv) | 108 | kls0e |
+| 3 | [I pen plotted secp256k1 (Bitcoin's elliptic curve)](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve) | 44 | futurecat |
+| 4 | [Wax: A User-Friendly Syntax for WebAssembly](https://tarides.com/blog/2026-11-26-wax/) | 81 | theanonymousone |
+| 5 | [Got PQC?](https://www.gotpqc.com) | 216 | owenthejumper |
+| 6 | [HN Jobs Trends](https://hnjobs.mathieularose.com/) | 112 | rzk |
+| 7 | [Icewind Dale](https://www.filfre.net/2026/12/icewind-dale/) | 15 | doppp |
+| 8 | [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) | 296 | hannob |
+| 9 | [Google sent me to collections: GCP's 20-min AI alert fired 1...](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) | 392 | sheep1165 |
+| 10 | [Examining a vintage RAM chip, I find a counterfeit with a di...](https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html) | 63 | dverlaeckt80 |
+| 11 | [US banks are sharing Social Security numbers with advertisin...](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/) | 384 | DeepLogin |
+| 12 | [The spectrum between coding and vibe coding](https://dmitryfrank.com/articles/ai_for_coding_in_2026) | 16 | dimonomid |
+| 13 | [Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x fas...](https://github.com/weavon/weavon) | 41 | deyvium |
+| 14 | [Richest 0.01% of Americans now hold their largest share of w...](https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j) | 338 | afavour |
+| 15 | [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) | 233 | ingve |
 
 ---
 
@@ -29,20 +29,20 @@
 
 | 项目 | 描述 | ⭐ Stars | 语言 |
 |------|------|---------|------|
-| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything with agents, f... | 487898 | TypeScript |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 338220 | Shell |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 315562 | JavaScript |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 290449 | TypeScript |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 238178 | None |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 203949 | JavaScript |
-| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194671 | Rust |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 156468 | Python |
-| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 153114 | TypeScript |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | Ship agent-written code you can trust: r... | 143322 | TypeScript |
+| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything with agents, f... | 489346 | TypeScript |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 339298 | Shell |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 316428 | JavaScript |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 290927 | TypeScript |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 238490 | None |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 204752 | JavaScript |
+| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194654 | Rust |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 157005 | Python |
+| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 156136 | TypeScript |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Ship agent-written code you can trust: r... | 142502 | TypeScript |
 
 <!-- NEWS_END -->
 <!-- COMPANY_SEARCH_START -->
-## 🏢 公司员工追踪 (2026-12-03 10:59:39 UTC)
+## 🏢 公司员工追踪 (2026-12-04 17:43:39 UTC)
 
 ### Google
 

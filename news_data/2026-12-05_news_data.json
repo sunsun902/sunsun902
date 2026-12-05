@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-05",
+  "hacker_news": [
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "score": 303,
+      "by": "throw0101d",
+      "time": "2026-12-05T12:51:07",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "score": 68,
+      "by": "doener",
+      "time": "2026-12-05T15:38:36",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "score": 600,
+      "by": "DeepLogin",
+      "time": "2026-12-05T06:44:19",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "score": 78,
+      "by": "ersinesen",
+      "time": "2026-12-05T12:37:21",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "score": 41,
+      "by": "robbiet480",
+      "time": "2026-12-05T17:24:50",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "url": "https://rlvrbook.com/",
+      "score": 36,
+      "by": "jonbaer",
+      "time": "2026-12-05T14:18:04",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "score": 63,
+      "by": "tosh",
+      "time": "2026-12-05T13:06:08",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+      "score": 37,
+      "by": "mvip",
+      "time": "2026-12-05T14:00:02",
+      "source": "Hacker News"
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "score": 26,
+      "by": "rbanffy",
+      "time": "2026-12-05T14:23:49",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "score": 35,
+      "by": "aghuang",
+      "time": "2026-12-05T17:22:31",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "url": "https://github.com/microtun/microtun-boot",
+      "score": 47,
+      "by": "dpeckett",
+      "time": "2026-12-05T12:50:49",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "score": 807,
+      "by": "tornikeo",
+      "time": "2026-12-05T10:41:53",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "score": 85,
+      "by": "gavinray",
+      "time": "2026-12-05T14:34:08",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+      "url": "https://scene.p10node.org/en",
+      "score": 66,
+      "by": "pierreneter",
+      "time": "2026-12-02T19:43:26",
+      "source": "Hacker News"
+    },
+    {
+      "title": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "score": 250,
+      "by": "jhack",
+      "time": "2026-12-05T05:29:40",
+      "source": "Hacker News"
+    },
+    {
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
+      "score": 209,
+      "by": "zdw",
+      "time": "2026-12-05T04:52:49",
+      "source": "Hacker News"
+    },
+    {
+      "title": "SSA from Bytecode: Imperative Pearl",
+      "url": "https://bernsteinbear.com/blog/ssa-bytecode/",
+      "score": 13,
+      "by": "surprisetalk",
+      "time": "2026-12-02T15:40:08",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "score": 20,
+      "by": "learner_yearner",
+      "time": "2026-12-05T13:36:57",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Forced Colour Testing",
+      "url": "https://www.24a11y.com/2026/forced-colour-testing/",
+      "score": 6,
+      "by": "robin_reala",
+      "time": "2026-12-03T08:50:22",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "score": 230,
+      "by": "lukaspetersson",
+      "time": "2026-12-05T01:02:50",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 490287,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 490287
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 340249,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 340249
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 316965,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 316965
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 291222,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 291222
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 238725,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 238725
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 205289,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 205289
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194642,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194642
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 157958,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 157958
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 157352,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 157352
+    },
+    {
+      "title": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 142583,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 142583
+    }
+  ]
+}

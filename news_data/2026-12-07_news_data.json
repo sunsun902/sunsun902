@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-07",
+  "hacker_news": [
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "score": 187,
+      "by": "acossta",
+      "time": "2026-12-07T21:06:26",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "score": 447,
+      "by": "susam",
+      "time": "2026-12-07T18:46:09",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "score": 159,
+      "by": "handfuloflight",
+      "time": "2026-12-07T19:49:54",
+      "source": "Hacker News"
+    },
+    {
+      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "score": 46,
+      "by": "talboren",
+      "time": "2026-12-07T21:20:41",
+      "source": "Hacker News"
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "score": 341,
+      "by": "nathanfig",
+      "time": "2026-12-07T17:00:54",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "score": 207,
+      "by": "NaOH",
+      "time": "2026-12-07T16:44:34",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "score": 47,
+      "by": "luu",
+      "time": "2026-12-06T00:55:53",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Xbox CLI",
+      "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
+      "score": 124,
+      "by": "tosh",
+      "time": "2026-12-03T12:13:29",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Disruption with GitHub Actions",
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "score": 78,
+      "by": "damontal",
+      "time": "2026-12-07T19:30:37",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "score": 499,
+      "by": "gaybees",
+      "time": "2026-12-07T11:35:17",
+      "source": "Hacker News"
+    },
+    {
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "score": 158,
+      "by": "woodruffw",
+      "time": "2026-12-07T16:54:26",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
+      "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+      "score": 15,
+      "by": "gmays",
+      "time": "2026-12-04T15:33:24",
+      "source": "Hacker News"
+    },
+    {
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "score": 279,
+      "by": "int08h",
+      "time": "2026-12-07T13:02:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A Better UTF-8 Automaton",
+      "url": "https://orlp.net/blog/utf8-dfa/",
+      "score": 58,
+      "by": "orlp",
+      "time": "2026-12-06T12:55:15",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "score": 152,
+      "by": "Bender",
+      "time": "2026-12-07T15:19:41",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "score": 150,
+      "by": "dylanhouli",
+      "time": "2026-12-07T17:37:36",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+      "url": "https://www.runconverge.com/careers/product-engineer",
+      "score": 1,
+      "by": "thomashlvt",
+      "time": "2026-12-07T17:01:25",
+      "source": "Hacker News"
+    },
+    {
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "score": 466,
+      "by": "quintussss",
+      "time": "2026-12-07T10:46:20",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "score": 284,
+      "by": "ViktorRay",
+      "time": "2026-12-07T12:12:10",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "url": "https://arxiv.org/abs/2612.07426",
+      "score": 139,
+      "by": "bathory",
+      "time": "2026-12-07T16:26:54",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 492474,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 492474
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 341958,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 341958
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 318450,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 318450
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 291923,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 291923
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 239209,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 239209
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 206594,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 206594
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194640,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194640
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 163089,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 163089
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 158164,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 158164
+    },
+    {
+      "title": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 142829,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 142829
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-08",
+  "hacker_news": [
+    {
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "score": 615,
+      "by": "ollin",
+      "time": "2026-12-08T17:03:55",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "score": 100,
+      "by": "lnivlac",
+      "time": "2026-12-08T19:19:10",
+      "source": "Hacker News"
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "score": 492,
+      "by": "encyclopedism",
+      "time": "2026-12-08T14:48:53",
+      "source": "Hacker News"
+    },
+    {
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "score": 185,
+      "by": "vinhnx",
+      "time": "2026-12-08T17:00:16",
+      "source": "Hacker News"
+    },
+    {
+      "title": "After the Lead Detonation in Iowa",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "score": 9,
+      "by": "maxall4",
+      "time": "2026-12-08T20:58:32",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The New Autodidacts",
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "score": 26,
+      "by": "samclemens",
+      "time": "2026-12-08T05:33:10",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "score": 110,
+      "by": "rafaelc",
+      "time": "2026-12-08T16:36:12",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "score": 17,
+      "by": "Brajeshwar",
+      "time": "2026-12-05T13:10:58",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "score": 99,
+      "by": "gmays",
+      "time": "2026-12-08T17:50:55",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Every infra tool eventually hosts a Minecraft server",
+      "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+      "score": 44,
+      "by": "teledream",
+      "time": "2026-12-08T14:01:33",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Frank Miller has died",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "score": 146,
+      "by": "toomanyrichies",
+      "time": "2026-12-08T17:15:28",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "score": 1331,
+      "by": "throwAwayXYZ69",
+      "time": "2026-12-08T08:17:34",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "score": 722,
+      "by": "Arqu",
+      "time": "2026-12-08T12:57:15",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "score": 403,
+      "by": "iamnothere",
+      "time": "2026-12-08T16:59:41",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Plasma physics progress towards fusion energy",
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "score": 85,
+      "by": "sam",
+      "time": "2026-12-08T16:04:57",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The War Thunder Forum Closure",
+      "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+      "score": 99,
+      "by": "Doubleguitars",
+      "time": "2026-12-07T21:11:10",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+      "url": "https://shahidhussain.com/projects/platen-reader/",
+      "score": 16,
+      "by": "shahidhussain",
+      "time": "2026-12-02T14:11:38",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "score": 54,
+      "by": "saurabh",
+      "time": "2026-12-03T13:21:09",
+      "source": "Hacker News"
+    },
+    {
+      "title": "What are OnlyFans creators really selling?",
+      "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+      "score": 10,
+      "by": "the-needful",
+      "time": "2026-12-08T20:38:55",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "score": 40,
+      "by": "meetpateltech",
+      "time": "2026-12-08T17:19:39",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 493597,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 493597
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 342810,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 342810
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 319433,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 319433
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 292326,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 292326
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 239455,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 239455
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 207218,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 207218
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194632,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194632
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 166241,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 166241
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 158583,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 158583
+    },
+    {
+      "title": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 142927,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 142927
+    }
+  ]
+}

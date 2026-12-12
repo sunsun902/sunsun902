@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-12",
+  "hacker_news": [
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 1129,
+      "by": "sfkgtbor",
+      "time": "2026-12-11T18:57:48",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "score": 111,
+      "by": "rowbin",
+      "time": "2026-12-11T23:10:41",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "score": 207,
+      "by": "tilt",
+      "time": "2026-12-11T21:32:56",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "score": 94,
+      "by": "simedw",
+      "time": "2026-12-10T14:04:33",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Biology · Left to Solve",
+      "url": "https://lefttosolve.com/biology",
+      "score": 17,
+      "by": "frozenseven",
+      "time": "2026-12-12T01:22:24",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "score": 125,
+      "by": "RachelF",
+      "time": "2026-12-11T21:40:53",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "score": 294,
+      "by": "sourdecor",
+      "time": "2026-12-11T18:53:40",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "score": 886,
+      "by": "RachelF",
+      "time": "2026-12-11T08:57:01",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A kind thing more people should do",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "score": 85,
+      "by": "lioeters",
+      "time": "2026-12-11T21:23:24",
+      "source": "Hacker News"
+    },
+    {
+      "title": "France's first electronic instrument library to open in Saint-Denis",
+      "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
+      "score": 28,
+      "by": "alberto-m",
+      "time": "2026-12-08T10:53:37",
+      "source": "Hacker News"
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "score": 245,
+      "by": "waximabbax",
+      "time": "2026-12-11T21:12:51",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "score": 181,
+      "by": "mrkn1",
+      "time": "2026-12-11T17:12:56",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Crush v1.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "score": 184,
+      "by": "andreynering",
+      "time": "2026-12-11T18:05:42",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Pesto – free, open-source desktop client for Kubernetes",
+      "url": "https://pesto.pt/",
+      "score": 8,
+      "by": "marcogarces",
+      "time": "2026-12-12T01:08:24",
+      "source": "Hacker News"
+    },
+    {
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "score": 486,
+      "by": "g-b-r",
+      "time": "2026-12-11T18:09:45",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "score": 356,
+      "by": "johnwards",
+      "time": "2026-12-11T13:13:34",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "score": 250,
+      "by": "soheilpro",
+      "time": "2026-12-11T14:57:28",
+      "source": "Hacker News"
+    },
+    {
+      "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+      "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+      "score": 24,
+      "by": "gmays",
+      "time": "2026-12-08T15:36:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "PostHog got attacked and what we're doing about it",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "score": 89,
+      "by": "amacneil",
+      "time": "2026-12-11T22:46:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "score": 173,
+      "by": "gavinray",
+      "time": "2026-12-11T17:42:32",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 496721,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 496721
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 345080,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 345080
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 321381,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 321381
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 293599,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 293599
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 240136,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 240136
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 209466,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 209466
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194622,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194622
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 175889,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 175889
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 159937,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 159937
+    },
+    {
+      "title": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 143636,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 143636
+    }
+  ]
+}

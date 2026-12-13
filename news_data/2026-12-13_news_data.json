@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-13",
+  "hacker_news": [
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "score": 247,
+      "by": "momentmaker",
+      "time": "2026-12-12T21:44:48",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "score": 99,
+      "by": "pelican0",
+      "time": "2026-12-12T22:48:46",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "score": 469,
+      "by": "asdfologist",
+      "time": "2026-12-12T18:11:14",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "score": 75,
+      "by": "UncleOxidant",
+      "time": "2026-12-12T21:13:04",
+      "source": "Hacker News"
+    },
+    {
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "score": 260,
+      "by": "coconutrandom",
+      "time": "2026-12-12T17:02:50",
+      "source": "Hacker News"
+    },
+    {
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "score": 266,
+      "by": "throwaway887228",
+      "time": "2026-12-12T17:42:47",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "score": 137,
+      "by": "ninjascotsman",
+      "time": "2026-12-12T01:44:48",
+      "source": "Hacker News"
+    },
+    {
+      "title": "BMDS – Bare Metal Do Stuff",
+      "url": "https://github.com/jthwho/bmds",
+      "score": 25,
+      "by": "AlexeyBrin",
+      "time": "2026-12-12T22:17:45",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Building a 3″ 1S Toothpick FPV Drone",
+      "url": "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/",
+      "score": 27,
+      "by": "tosh",
+      "time": "2026-12-07T15:44:50",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "score": 146,
+      "by": "coryalthoff",
+      "time": "2026-12-12T17:04:55",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "score": 75,
+      "by": "cainxinth",
+      "time": "2026-12-12T20:19:27",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "score": 22,
+      "by": "scuppernong",
+      "time": "2026-12-12T22:26:36",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A Brain Tumor Patient's Journey",
+      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+      "score": 63,
+      "by": "sebg",
+      "time": "2026-12-10T19:07:16",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "score": 7,
+      "by": "sandromaglione",
+      "time": "2026-12-13T00:21:40",
+      "source": "Hacker News"
+    },
+    {
+      "title": "How I spent 20 months making an ultra-cheap SLAM camera",
+      "url": "https://mightycamera.com/story",
+      "score": 6,
+      "by": "asadm",
+      "time": "2026-12-10T15:13:11",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "score": 219,
+      "by": "Rocka24",
+      "time": "2026-12-12T14:19:14",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Cat Petting Simulator – Astra 6.3 Edition",
+      "url": "https://dthree.github.io/cat-petting-simluator-2-0/",
+      "score": 3,
+      "by": "frabjoused",
+      "time": "2026-12-13T00:35:14",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "score": 58,
+      "by": "tuct",
+      "time": "2026-12-12T18:35:46",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "url": "https://github.com/Pauli1Go/a12z-linux",
+      "score": 30,
+      "by": "walterbell",
+      "time": "2026-12-12T20:33:39",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Sony's Camera BootROM Backdoor",
+      "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+      "score": 63,
+      "by": "wondersky",
+      "time": "2026-12-11T17:10:24",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 497481,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 497481
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 345644,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 345644
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 321851,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 321851
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 294046,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 294046
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 240636,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 240636
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 210622,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 210622
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194581,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194581
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 177760,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 177760
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 160286,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 160286
+    },
+    {
+      "title": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 143780,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 143780
+    }
+  ]
+}

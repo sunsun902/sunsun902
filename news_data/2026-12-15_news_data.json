@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-15",
+  "hacker_news": [
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "score": 407,
+      "by": "bigwheels",
+      "time": "2026-12-15T00:41:50",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "score": 1273,
+      "by": "amima",
+      "time": "2026-12-14T19:02:44",
+      "source": "Hacker News"
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "score": 2025,
+      "by": "dares2573",
+      "time": "2026-12-14T12:40:17",
+      "source": "Hacker News"
+    },
+    {
+      "title": "How to get P-384 certificates from Let's Encrypt",
+      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "score": 73,
+      "by": "weddpros",
+      "time": "2026-12-11T15:14:40",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+      "score": 14,
+      "by": "thunderbong",
+      "time": "2026-12-13T04:18:08",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "score": 307,
+      "by": "steveklabnik",
+      "time": "2026-12-14T19:25:33",
+      "source": "Hacker News"
+    },
+    {
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "score": 265,
+      "by": "daRealDodo",
+      "time": "2026-12-14T20:43:21",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "score": 57,
+      "by": "renehsz",
+      "time": "2026-12-15T01:41:33",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "score": 179,
+      "by": "LelouBil",
+      "time": "2026-12-14T21:12:33",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "url": "https://taggart-tech.com/edge/",
+      "score": 57,
+      "by": "renehsz",
+      "time": "2026-12-15T01:44:10",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "score": 490,
+      "by": "asdfologist",
+      "time": "2026-12-14T17:12:31",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "score": 79,
+      "by": "slopinthebag",
+      "time": "2026-12-15T00:05:28",
+      "source": "Hacker News"
+    },
+    {
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "score": 389,
+      "by": "mikhael",
+      "time": "2026-12-14T18:15:13",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "score": 247,
+      "by": "MrLokans",
+      "time": "2026-12-14T19:14:50",
+      "source": "Hacker News"
+    },
+    {
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "score": 602,
+      "by": "Atreiden",
+      "time": "2026-12-14T12:58:59",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Go talks catalog: Explore Go conference talks",
+      "url": "https://talks.antonz.org/",
+      "score": 21,
+      "by": "ingve",
+      "time": "2026-12-12T17:18:07",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "score": 318,
+      "by": "ohy",
+      "time": "2026-12-14T18:00:33",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "score": 11,
+      "by": "subaelyo",
+      "time": "2026-12-15T04:34:04",
+      "source": "Hacker News"
+    },
+    {
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "score": 243,
+      "by": "bhrlady",
+      "time": "2026-12-14T17:30:31",
+      "source": "Hacker News"
+    },
+    {
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "score": 90,
+      "by": "sonabinu",
+      "time": "2026-12-14T16:01:18",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 499779,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 499779
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 347419,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 347419
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 323016,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 323016
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 295248,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 295248
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 241274,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 241274
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 213339,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 213339
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194478,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194478
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 183838,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 183838
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 161065,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 161065
+    },
+    {
+      "title": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 144063,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 144063
+    }
+  ]
+}

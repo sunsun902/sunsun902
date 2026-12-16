@@ -2,163 +2,163 @@
   "date": "2026-12-16",
   "hacker_news": [
     {
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 456,
+      "by": "acossta",
+      "time": "2026-12-16T16:03:28",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "score": 268,
+      "by": "deroe",
+      "time": "2026-12-16T16:22:03",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "score": 289,
+      "by": "frizlab",
+      "time": "2026-12-16T14:29:14",
+      "source": "Hacker News"
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "score": 137,
+      "by": "eigenBasis",
+      "time": "2026-12-16T16:23:17",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 255,
+      "by": "alfanick",
+      "time": "2026-12-16T15:19:06",
+      "source": "Hacker News"
+    },
+    {
+      "title": "You won't find me on LinkedIn anymore",
+      "url": "https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore",
+      "score": 43,
+      "by": "speckx",
+      "time": "2026-12-16T18:32:44",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Toronto approves one-year data centre moratorium",
+      "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
+      "score": 36,
+      "by": "hubraumhugo",
+      "time": "2026-12-16T17:53:23",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "score": 375,
+      "by": "malshe",
+      "time": "2026-12-16T15:54:59",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "score": 171,
+      "by": "mfrw",
+      "time": "2026-12-16T14:01:47",
+      "source": "Hacker News"
+    },
+    {
+      "title": "LoomNano: Three tiny transformers you can train from scratch",
+      "url": "https://github.com/kaicianflone/LoomNano",
+      "score": 25,
+      "by": "kfrancesco1",
+      "time": "2026-12-16T17:40:07",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "url": "https://www.workatastartup.com/jobs/130698",
+      "score": 1,
+      "by": "brianjkim21",
+      "time": "2026-12-16T17:00:27",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "score": 231,
+      "by": "reimertz",
+      "time": "2026-12-16T12:02:30",
+      "source": "Hacker News"
+    },
+    {
+      "title": "SDR32 – A Modern RTL-SDR Alternative",
+      "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+      "score": 19,
+      "by": "zdw",
+      "time": "2026-12-16T17:54:12",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "score": 391,
+      "by": "Ericuka",
+      "time": "2026-12-16T10:14:21",
+      "source": "Hacker News"
+    },
+    {
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "score": 314,
+      "score": 968,
       "by": "zdw",
       "time": "2026-12-16T00:26:59",
       "source": "Hacker News"
     },
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "score": 1898,
-      "by": "edent",
-      "time": "2026-12-15T16:03:32",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "score": 108,
+      "by": "danvdb",
+      "time": "2026-12-16T16:53:55",
       "source": "Hacker News"
     },
     {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 33,
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "score": 115,
+      "by": "speckx",
+      "time": "2026-12-16T16:24:50",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "score": 89,
       "by": "notfried",
-      "time": "2026-12-16T03:26:39",
+      "time": "2026-12-16T13:05:07",
       "source": "Hacker News"
     },
     {
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 666,
-      "by": "aghuang",
-      "time": "2026-12-15T19:14:36",
+      "title": "Wiki-numbers: Every number in English Wikipedia",
+      "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
+      "score": 54,
+      "by": "helsinkiandrew",
+      "time": "2026-12-14T14:49:08",
       "source": "Hacker News"
     },
     {
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "score": 347,
-      "by": "sklargh",
-      "time": "2026-12-15T20:48:44",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 265,
-      "by": "ravenical",
-      "time": "2026-12-15T22:07:20",
-      "source": "Hacker News"
-    },
-    {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 461,
-      "by": "blueSky1989",
-      "time": "2026-12-16T00:36:57",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "score": 41,
-      "by": "fzliu",
-      "time": "2026-12-16T01:42:12",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "score": 65,
-      "by": "brandonb",
-      "time": "2026-12-16T00:03:43",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "score": 358,
-      "by": "technics256",
-      "time": "2026-12-15T14:53:47",
-      "source": "Hacker News"
-    },
-    {
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "score": 122,
-      "by": "syntheticheart",
-      "time": "2026-12-15T21:57:34",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Reverse Engineering an USB mouse (2024)",
-      "url": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
-      "score": 10,
-      "by": "germanrabbit",
-      "time": "2026-12-13T07:09:40",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "url": "https://news.ycombinator.com/item?id=50905886",
-      "score": 105,
-      "by": "windsor",
-      "time": "2026-12-15T15:10:39",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "score": 175,
-      "by": "jo3_l",
-      "time": "2026-12-15T16:19:24",
-      "source": "Hacker News"
-    },
-    {
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "url": "https://github.com/tenderlove/zruby",
-      "score": 218,
-      "by": "ksec",
-      "time": "2026-12-15T15:31:05",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "url": "https://github.com/rfgplk/fibmalloc",
-      "score": 154,
-      "by": "rfgplk",
-      "time": "2026-12-15T17:26:23",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "url": "https://news.ycombinator.com/item?id=50908326",
-      "score": 260,
-      "by": "ex-aws-dude",
-      "time": "2026-12-15T18:02:09",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Statement on Blacklight Findings",
-      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-      "score": 79,
-      "by": "nradov",
-      "time": "2026-12-15T21:21:36",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-      "score": 85,
-      "by": "aanet",
-      "time": "2026-12-15T18:36:08",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Why scientists can't recreate the sound of Stradivarius violins",
-      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
-      "score": 90,
-      "by": "1659447091",
-      "time": "2026-12-15T06:54:54",
+      "title": "The End of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "score": 23,
+      "by": "jarboot",
+      "time": "2026-12-16T18:58:40",
       "source": "Hacker News"
     }
   ],
@@ -167,91 +167,91 @@
       "title": "morluto/rea",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 500767,
+      "stars": 501641,
       "language": "TypeScript",
       "source": "GitHub Trending",
-      "score": 500767
+      "score": 501641
     },
     {
       "title": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 348485,
+      "stars": 349402,
       "language": "Shell",
       "source": "GitHub Trending",
-      "score": 348485
+      "score": 349402
     },
     {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 323570,
+      "stars": 323870,
       "language": "JavaScript",
       "source": "GitHub Trending",
-      "score": 323570
+      "score": 323870
     },
     {
       "title": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
-      "stars": 295673,
+      "stars": 296027,
       "language": "TypeScript",
       "source": "GitHub Trending",
-      "score": 295673
+      "score": 296027
     },
     {
       "title": "multica-ai/andrej-karpathy-skills",
       "url": "https://github.com/multica-ai/andrej-karpathy-skills",
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-      "stars": 241439,
+      "stars": 241559,
       "language": null,
       "source": "GitHub Trending",
-      "score": 241439
+      "score": 241559
     },
     {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 214052,
+      "stars": 214578,
       "language": "JavaScript",
       "source": "GitHub Trending",
-      "score": 214052
+      "score": 214578
     },
     {
       "title": "ultraworkers/claw-code",
       "url": "https://github.com/ultraworkers/claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-      "stars": 194452,
+      "stars": 194430,
       "language": "Rust",
       "source": "GitHub Trending",
-      "score": 194452
+      "score": 194430
     },
     {
       "title": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 186544,
+      "stars": 188481,
       "language": "TypeScript",
       "source": "GitHub Trending",
-      "score": 186544
+      "score": 188481
     },
     {
       "title": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 161439,
+      "stars": 161711,
       "language": "Python",
       "source": "GitHub Trending",
-      "score": 161439
+      "score": 161711
     },
     {
       "title": "garrytan/gstack",
       "url": "https://github.com/garrytan/gstack",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-      "stars": 144241,
+      "stars": 144350,
       "language": "TypeScript",
       "source": "GitHub Trending",
-      "score": 144241
+      "score": 144350
     }
   ]
 }

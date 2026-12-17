@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-17",
+  "hacker_news": [
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "score": 297,
+      "by": "laurex",
+      "time": "2026-12-17T14:24:52",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "score": 57,
+      "by": "wondersky",
+      "time": "2026-12-17T15:01:06",
+      "source": "Hacker News"
+    },
+    {
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "score": 85,
+      "by": "petecooper",
+      "time": "2026-12-17T14:22:02",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "score": 2223,
+      "by": "slopinthebag",
+      "time": "2026-12-16T23:44:46",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Gmail is still locking accounts out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "score": 115,
+      "by": "natezwe",
+      "time": "2026-12-17T14:24:41",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "score": 3624,
+      "by": "jarboot",
+      "time": "2026-12-16T18:58:40",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "score": 461,
+      "by": "busssard",
+      "time": "2026-12-17T09:18:12",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "score": 1543,
+      "by": "todsacerdoti",
+      "time": "2026-12-16T19:58:25",
+      "source": "Hacker News"
+    },
+    {
+      "title": "2027 is prime year",
+      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+      "score": 250,
+      "by": "antononcube",
+      "time": "2026-12-13T15:43:51",
+      "source": "Hacker News"
+    },
+    {
+      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+      "url": "https://news.ycombinator.com/item?id=50936068",
+      "score": 45,
+      "by": "petecooper",
+      "time": "2026-12-17T14:18:13",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "score": 691,
+      "by": "sdko",
+      "time": "2026-12-16T22:05:48",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "score": 552,
+      "by": "MarcScott",
+      "time": "2026-12-17T00:04:32",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+      "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+      "score": 26,
+      "by": "iamnothere",
+      "time": "2026-12-17T14:45:10",
+      "source": "Hacker News"
+    },
+    {
+      "title": "JavaScript: Designing a Language in 10 Days",
+      "url": "https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA",
+      "score": 4,
+      "by": "rbanffy",
+      "time": "2026-12-17T14:26:09",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Typography of Neon Genesis Evangelion (2019)",
+      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+      "score": 163,
+      "by": "Ariarule",
+      "time": "2026-12-12T15:31:38",
+      "source": "Hacker News"
+    },
+    {
+      "title": "FreeBSD 15.2",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "score": 208,
+      "by": "kev009",
+      "time": "2026-12-15T04:20:48",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "score": 540,
+      "by": "MrFinch",
+      "time": "2026-12-16T19:19:40",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "score": 409,
+      "by": "pmandelstein",
+      "time": "2026-12-16T23:02:25",
+      "source": "Hacker News"
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "score": 262,
+      "by": "wondersky",
+      "time": "2026-12-17T01:12:08",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "score": 405,
+      "by": "wondersky",
+      "time": "2026-12-16T18:45:47",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 502589,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 502589
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 350489,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 350489
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 324217,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 324217
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 296549,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 296549
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 241681,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 241681
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 215196,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 215196
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194378,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194378
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 191297,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 191297
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 162018,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 162018
+    },
+    {
+      "title": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 144574,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 144574
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-18",
+  "hacker_news": [
+    {
+      "title": "Long Live Anna's Archive",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "score": 305,
+      "by": "illo",
+      "time": "2026-12-18T13:33:32",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "url": "https://chalmovsky.com/posts/contabo",
+      "score": 70,
+      "by": "chalmovsky",
+      "time": "2026-12-18T14:10:45",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "score": 30,
+      "by": "antononcube",
+      "time": "2026-12-18T13:52:56",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "score": 269,
+      "by": "matt_d",
+      "time": "2026-12-18T08:44:07",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "score": 641,
+      "by": "so-cal-schemer",
+      "time": "2026-12-18T04:55:30",
+      "source": "Hacker News"
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "score": 312,
+      "by": "ratio53",
+      "time": "2026-12-18T11:30:32",
+      "source": "Hacker News"
+    },
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "score": 447,
+      "by": "goodburb",
+      "time": "2026-12-18T05:40:48",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "score": 146,
+      "by": "sirobg",
+      "time": "2026-12-18T12:25:18",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
+      "url": "https://jessewaites.com/blog/post/robert-johnson",
+      "score": 17,
+      "by": "piratebroadcast",
+      "time": "2026-12-18T15:15:43",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Future of Libjpeg-Turbo",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "score": 14,
+      "by": "Y-bar",
+      "time": "2026-12-18T14:18:32",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "score": 1535,
+      "by": "terramex",
+      "time": "2026-12-17T18:33:57",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+      "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
+      "score": 20,
+      "by": "NaOH",
+      "time": "2026-12-17T21:25:56",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+      "score": 1,
+      "by": "louis_w_gk",
+      "time": "2026-12-18T12:01:11",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Surprise find of pristine galaxy promises insights into first star formation",
+      "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy",
+      "score": 18,
+      "by": "preethamrangu",
+      "time": "2026-12-17T14:52:32",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "score": 1580,
+      "by": "laurex",
+      "time": "2026-12-17T14:24:52",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "score": 206,
+      "by": "bigwhite",
+      "time": "2026-12-18T05:30:04",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "score": 400,
+      "by": "nreece",
+      "time": "2026-12-17T06:42:36",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "score": 989,
+      "by": "wondersky",
+      "time": "2026-12-17T15:01:06",
+      "source": "Hacker News"
+    },
+    {
+      "title": "My first hardware project in Shenzhen",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "score": 191,
+      "by": "meixg",
+      "time": "2026-12-18T03:26:32",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "score": 428,
+      "by": "mahmoudimus",
+      "time": "2026-12-17T20:44:55",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 503693,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 503693
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 351699,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 351699
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 324616,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 324616
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 297114,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 297114
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 241878,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 241878
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 215854,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 215854
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194330,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194330
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 193950,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 193950
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 162364,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 162364
+    },
+    {
+      "title": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 144785,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 144785
+    }
+  ]
+}

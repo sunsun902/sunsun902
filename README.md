@@ -1,5 +1,5 @@
 <!-- NEWS_START -->
-# 📰 每日热点汇总 (2026-12-18 15:37:19 UTC)
+# 📰 每日热点汇总 (2026-12-19 14:52:44 UTC)
 
 > 数据来源: Hacker News 热榜 + GitHub 热门仓库
 
@@ -7,21 +7,21 @@
 
 | 排名 | 标题 | ⭐ 热度 | 发布者 |
 |------|------|---------|--------|
-| 1 | [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/) | 305 | illo |
-| 2 | [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo) | 70 | chalmovsky |
-| 3 | [Using Apple's foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659) | 30 | antononcube |
-| 4 | [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) | 269 | matt_d |
-| 5 | [The Hacker News community in your city](https://meet.hn) | 641 | so-cal-schemer |
-| 6 | [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) | 312 | ratio53 |
-| 7 | [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) | 447 | goodburb |
-| 8 | [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472) | 146 | sirobg |
-| 9 | [Astra 6.3 solves the mystery of blues guitarist Robert Johns...](https://jessewaites.com/blog/post/robert-johnson) | 17 | piratebroadcast |
-| 10 | [The Future of Libjpeg-Turbo](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959) | 14 | Y-bar |
-| 11 | [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) | 1535 | terramex |
-| 12 | [Trees Before Trees: A Natural History of Billions of Years o...](https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/) | 20 | NaOH |
-| 13 | [Glasskube (YC S24) Is Hiring a Founding GTM in Chicago](https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm) | 1 | louis_w_gk |
-| 14 | [Surprise find of pristine galaxy promises insights into firs...](https://www.mpia.de/news/science/2026-12-pristine-galaxy) | 18 | preethamrangu |
-| 15 | [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | 1580 | laurex |
+| 1 | [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/) | 117 | ExMachina73 |
+| 2 | [Wix refunded my com domain transfer, locked my account, and ...](https://news.ycombinator.com/item?id=50962809) | 563 | 0-day |
+| 3 | [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) | 1309 | rendx |
+| 4 | [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/) | 100 | ibobev |
+| 5 | [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) | 638 | giancarlostoro |
+| 6 | [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) | 325 | cwaffles |
+| 7 | [The Missing IBM Slides](https://mylesmarino.com/posts/ibm) | 128 | tjwds |
+| 8 | [Former employees say OpenAI and Anthropic prioritized winnin...](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) | 31 | pseudolus |
+| 9 | [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) | 185 | kuahyeow |
+| 10 | [PureDarwin 2026.12: A Fresh Start](https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html) | 71 | nateb2022 |
+| 11 | [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/) | 585 | notfried |
+| 12 | [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | 758 | _hmj |
+| 13 | [UWS Woman Still Lives with 2 Turtles She Saved from Soup in ...](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her) | 4 | gnabgib |
+| 14 | [Lisperati 1000 DIY handheld computer](https://github.com/drcode/lisperati-1000-diy) | 7 | clircle |
+| 15 | [Redis confirms GitHub breach: Hijacked accounts hit signing ...](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) | 317 | MadrasThorn |
 
 ---
 
@@ -29,20 +29,20 @@
 
 | 项目 | 描述 | ⭐ Stars | 语言 |
 |------|------|---------|------|
-| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine eve... | 503693 | TypeScript |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 351699 | Shell |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 324616 | JavaScript |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 297114 | TypeScript |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 241878 | None |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 215854 | JavaScript |
-| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194330 | Rust |
-| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 193950 | TypeScript |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 162364 | Python |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | Ship agent-written code you can trust: r... | 144785 | TypeScript |
+| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine eve... | 504520 | TypeScript |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 352705 | Shell |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 324939 | JavaScript |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 297479 | TypeScript |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 242001 | None |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 216384 | JavaScript |
+| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 195952 | TypeScript |
+| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194299 | Rust |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 162659 | Python |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Ship agent-written code you can trust: r... | 144953 | TypeScript |
 
 <!-- NEWS_END -->
 <!-- COMPANY_SEARCH_START -->
-## 🏢 公司员工追踪 (2026-12-18 15:37:16 UTC)
+## 🏢 公司员工追踪 (2026-12-19 14:52:41 UTC)
 
 ### Google
 

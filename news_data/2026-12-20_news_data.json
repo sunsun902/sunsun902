@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-20",
+  "hacker_news": [
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "score": 509,
+      "by": "ashbreaker",
+      "time": "2026-12-20T12:37:23",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "score": 172,
+      "by": "johndamaia",
+      "time": "2026-12-20T09:50:06",
+      "source": "Hacker News"
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "score": 312,
+      "by": "colinmcd",
+      "time": "2026-12-20T07:48:49",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "score": 46,
+      "by": "ibobev",
+      "time": "2026-12-17T15:51:17",
+      "source": "Hacker News"
+    },
+    {
+      "title": "We Still Need to Memorise",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "score": 133,
+      "by": "cauliflower99",
+      "time": "2026-12-18T00:31:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "score": 79,
+      "by": "qwertox",
+      "time": "2026-12-20T10:20:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "score": 23,
+      "by": "moyer",
+      "time": "2026-12-19T14:15:53",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "url": "https://mightycamera.com/pro",
+      "score": 75,
+      "by": "asadm",
+      "time": "2026-12-17T17:41:40",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Great Stalacpipe Organ",
+      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+      "score": 42,
+      "by": "maxweylandt",
+      "time": "2026-12-18T11:46:35",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "score": 114,
+      "by": "Rochus",
+      "time": "2026-12-17T02:15:52",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "score": 245,
+      "by": "ferfumarma",
+      "time": "2026-12-20T11:13:15",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Future of AI",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "score": 14,
+      "by": "Mahdiii",
+      "time": "2026-12-20T14:12:38",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "score": 1648,
+      "by": "f6v",
+      "time": "2026-12-19T18:29:30",
+      "source": "Hacker News"
+    },
+    {
+      "title": "What RLHF and human in the loop mean",
+      "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+      "score": 6,
+      "by": "unknownboard",
+      "time": "2026-12-20T13:27:42",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "url": "https://github.com/jordanful/supergif",
+      "score": 102,
+      "by": "jordanf",
+      "time": "2026-12-18T13:13:40",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+      "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+      "score": 9,
+      "by": "bookofjoe",
+      "time": "2026-12-19T14:32:01",
+      "source": "Hacker News"
+    },
+    {
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "score": 152,
+      "by": "vrganj",
+      "time": "2026-12-20T10:44:11",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "score": 321,
+      "by": "aghuang",
+      "time": "2026-12-20T00:59:15",
+      "source": "Hacker News"
+    },
+    {
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "score": 436,
+      "by": "mwcampbell",
+      "time": "2026-12-19T14:10:05",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "score": 388,
+      "by": "thunderbong",
+      "time": "2026-12-19T03:48:35",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 505342,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 505342
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 353583,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 353583
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 325528,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 325528
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 297863,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 297863
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 242153,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 242153
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 217003,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 217003
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 198242,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 198242
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194265,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194265
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 163060,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 163060
+    },
+    {
+      "title": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 145083,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 145083
+    }
+  ]
+}

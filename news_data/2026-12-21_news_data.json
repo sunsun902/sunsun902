@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-21",
+  "hacker_news": [
+    {
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "score": 252,
+      "by": "warthog",
+      "time": "2026-12-21T17:05:56",
+      "source": "Hacker News"
+    },
+    {
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "score": 153,
+      "by": "acossta",
+      "time": "2026-12-21T15:50:02",
+      "source": "Hacker News"
+    },
+    {
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "score": 245,
+      "by": "chaos_emergent",
+      "time": "2026-12-21T13:56:21",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Anti-Singularity",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+      "score": 151,
+      "by": "jjgreen",
+      "time": "2026-12-21T14:56:45",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Darktable 5.8.0",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "score": 169,
+      "by": "xiaoyu2006",
+      "time": "2026-12-21T14:25:54",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "score": 158,
+      "by": "ourmandave",
+      "time": "2026-12-21T14:31:34",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "score": 244,
+      "by": "frostbyte7",
+      "time": "2026-12-21T12:54:46",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "score": 22,
+      "by": "xnx",
+      "time": "2026-12-21T17:48:14",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "score": 361,
+      "by": "robin_reala",
+      "time": "2026-12-21T09:47:28",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A shallow dive into formal verification",
+      "url": "https://vitalik.eth.link/general/2026/05/18/fv.html",
+      "score": 46,
+      "by": "gurjeet",
+      "time": "2026-12-19T00:45:48",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: So, where is all the improvement?",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "score": 40,
+      "by": "d--b",
+      "time": "2026-12-21T17:27:26",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Not a great way for paying back what you learned from others",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "score": 1206,
+      "by": "matthieu_bl",
+      "time": "2026-12-21T09:32:34",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Formal Methods Theater",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "score": 324,
+      "by": "jgrodziski",
+      "time": "2026-12-18T14:58:17",
+      "source": "Hacker News"
+    },
+    {
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "url": "https://actionmeshv2.rsabathier.com/",
+      "score": 119,
+      "by": "lnyan",
+      "time": "2026-12-21T12:01:44",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "score": 408,
+      "by": "thm",
+      "time": "2026-12-21T13:58:01",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "score": 48,
+      "by": "giuliomagnifico",
+      "time": "2026-12-21T16:49:21",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "score": 360,
+      "by": "ndr",
+      "time": "2026-12-21T12:23:01",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I am not afraid for the future of mathematics",
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "score": 120,
+      "by": "fcse",
+      "time": "2026-12-21T12:25:03",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "score": 764,
+      "by": "ISNIT",
+      "time": "2026-12-21T14:47:45",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Free the Firmware",
+      "url": "https://freethefirmware.org/",
+      "score": 145,
+      "by": "catab",
+      "time": "2026-12-21T07:45:21",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 506609,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 506609
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 354513,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 354513
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 326181,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 326181
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 298320,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 298320
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 242406,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 242406
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 217688,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 217688
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 201728,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 201728
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194212,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194212
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 163536,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 163536
+    },
+    {
+      "title": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 145254,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 145254
+    }
+  ]
+}

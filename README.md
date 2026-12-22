@@ -1,5 +1,5 @@
 <!-- NEWS_START -->
-# 📰 每日热点汇总 (2026-12-21 18:38:56 UTC)
+# 📰 每日热点汇总 (2026-12-22 16:29:53 UTC)
 
 > 数据来源: Hacker News 热榜 + GitHub 热门仓库
 
@@ -7,21 +7,21 @@
 
 | 排名 | 标题 | ⭐ 热度 | 发布者 |
 |------|------|---------|--------|
-| 1 | [Pi Roam](https://pi.dev/roam) | 252 | warthog |
-| 2 | [4k malicious agent skills on skills.sh deliver a Windows inf...](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) | 153 | acossta |
-| 3 | [GPT‑Ada helps physicists make progress on decades-old proble...](https://openai.com/index/gpt-ada-physics/) | 245 | chaos_emergent |
-| 4 | [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057) | 151 | jjgreen |
-| 5 | [Darktable 5.8.0](https://www.darktable.org/2026/12/darktable-5.8.0-released/) | 169 | xiaoyu2006 |
-| 6 | [A Protein-Folding Expert Would Like a Word with Mathematicia...](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/) | 158 | ourmandave |
-| 7 | [Brain adapts to robotic 'Third Thumb' almost instantly, stud...](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds) | 244 | frostbyte7 |
-| 8 | [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/) | 22 | xnx |
-| 9 | [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/) | 361 | robin_reala |
-| 10 | [A shallow dive into formal verification](https://vitalik.eth.link/general/2026/05/18/fv.html) | 46 | gurjeet |
-| 11 | [Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690) | 40 | d--b |
-| 12 | [Not a great way for paying back what you learned from others](https://twitter.com/arthurmensch/status/2134902728568774739) | 1206 | matthieu_bl |
-| 13 | [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/) | 324 | jgrodziski |
-| 14 | [ActionMeshV2: Self-Supervised 3D Shape Factorization for Lon...](https://actionmeshv2.rsabathier.com/) | 119 | lnyan |
-| 15 | [OpenAI Voyager](https://openai.com/index/voyager/) | 408 | thm |
+| 1 | [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/) | 375 | jgoyvaerts |
+| 2 | [Endometriosis: A Cancer-Like Phenomenon](https://www.intechopen.com/chapters/1241764) | 230 | Topfi |
+| 3 | [Claude won't finish an XSS audit on my own website without “...](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) | 1345 | hoodied |
+| 4 | [Bosch launches official heat pump APIs for local and remote ...](https://developer.bosch-homecomfortgroup.com/) | 255 | n03dic0de3 |
+| 5 | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) | 16 | notfried |
+| 6 | ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) | 2615 | ubutler |
+| 7 | [Ruby 4.1 Is the Most Memory Efficient Version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/) | 67 | ksec |
+| 8 | [Ask HN: Any way we could have an additional, non-AI frontpag...](https://news.ycombinator.com/item?id=51004044) | 970 | pif |
+| 9 | [DeepSeek prices may be causing Anthropic to influence govern...](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) | 1029 | 0xbadcafebee |
+| 10 | [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983) | 1048 | Can_K |
+| 11 | [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) | 820 | tocariimaa |
+| 12 | [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) | 847 | fnoef |
+| 13 | [OpenWrt 25.12.7 fixes critical vulnerability](https://lwn.net/Articles/1115634/) | 47 | trelane |
+| 14 | [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | 1263 | _hmj |
+| 15 | [Simulated Violin](https://www.virtu.is/p/simulated-violin) | 139 | chaosprint |
 
 ---
 
@@ -29,20 +29,20 @@
 
 | 项目 | 描述 | ⭐ Stars | 语言 |
 |------|------|---------|------|
-| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine eve... | 506609 | TypeScript |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 354513 | Shell |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 326181 | JavaScript |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 298320 | TypeScript |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 242406 | None |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 217688 | JavaScript |
-| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 201728 | TypeScript |
-| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194212 | Rust |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 163536 | Python |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | Ship agent-written code you can trust: r... | 145254 | TypeScript |
+| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine eve... | 507615 | TypeScript |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 355261 | Shell |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 326669 | JavaScript |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 298750 | TypeScript |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 242627 | None |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 218166 | JavaScript |
+| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 204413 | TypeScript |
+| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194182 | Rust |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 163874 | Python |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Ship agent-written code you can trust: r... | 145380 | TypeScript |
 
 <!-- NEWS_END -->
 <!-- COMPANY_SEARCH_START -->
-## 🏢 公司员工追踪 (2026-12-21 18:38:54 UTC)
+## 🏢 公司员工追踪 (2026-12-22 16:29:50 UTC)
 
 ### Google
 

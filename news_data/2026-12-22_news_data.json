@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-22",
+  "hacker_news": [
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "score": 375,
+      "by": "jgoyvaerts",
+      "time": "2026-12-22T13:38:26",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "score": 230,
+      "by": "Topfi",
+      "time": "2026-12-22T14:08:25",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "score": 1345,
+      "by": "hoodied",
+      "time": "2026-12-22T06:05:14",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "score": 255,
+      "by": "n03dic0de3",
+      "time": "2026-12-22T11:36:06",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "score": 16,
+      "by": "notfried",
+      "time": "2026-12-22T15:58:09",
+      "source": "Hacker News"
+    },
+    {
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "score": 2615,
+      "by": "ubutler",
+      "time": "2026-12-21T23:34:20",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "score": 67,
+      "by": "ksec",
+      "time": "2026-12-20T10:44:30",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "score": 970,
+      "by": "pif",
+      "time": "2026-12-22T09:36:14",
+      "source": "Hacker News"
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "score": 1029,
+      "by": "0xbadcafebee",
+      "time": "2026-12-22T02:18:16",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "score": 1048,
+      "by": "Can_K",
+      "time": "2026-12-22T07:34:38",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "score": 820,
+      "by": "tocariimaa",
+      "time": "2026-12-22T02:10:43",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "score": 847,
+      "by": "fnoef",
+      "time": "2026-12-22T07:21:28",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "url": "https://lwn.net/Articles/1115634/",
+      "score": 47,
+      "by": "trelane",
+      "time": "2026-12-22T13:37:05",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "score": 1263,
+      "by": "_hmj",
+      "time": "2026-12-21T19:36:02",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Simulated Violin",
+      "url": "https://www.virtu.is/p/simulated-violin",
+      "score": 139,
+      "by": "chaosprint",
+      "time": "2026-12-21T10:33:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "score": 640,
+      "by": "acossta",
+      "time": "2026-12-22T00:09:39",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Quantifier Elimination",
+      "url": "https://www.strandmark.net/noquant.html",
+      "score": 10,
+      "by": "petters",
+      "time": "2026-12-21T14:58:50",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Astra Refuses to Write Code",
+      "url": "https://news.ycombinator.com/item?id=51004152",
+      "score": 241,
+      "by": "8lamaster8",
+      "time": "2026-12-22T09:46:26",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "score": 892,
+      "by": "MonLiH",
+      "time": "2026-12-21T19:52:37",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "score": 205,
+      "by": "thelastgallon",
+      "time": "2026-12-22T05:48:35",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 507615,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 507615
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 355261,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 355261
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 326669,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 326669
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 298750,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 298750
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 242627,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 242627
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 218166,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 218166
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 204413,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 204413
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194182,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194182
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 163874,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 163874
+    },
+    {
+      "title": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 145380,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 145380
+    }
+  ]
+}

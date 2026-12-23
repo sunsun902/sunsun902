@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-23",
+  "hacker_news": [
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "score": 130,
+      "by": "erfanzar",
+      "time": "2026-12-23T13:43:24",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "score": 1155,
+      "by": "cik",
+      "time": "2026-12-23T08:07:08",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "score": 54,
+      "by": "robotswantdata",
+      "time": "2026-12-23T14:00:19",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "score": 312,
+      "by": "matheusmoreira",
+      "time": "2026-12-23T13:18:34",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "score": 57,
+      "by": "latein",
+      "time": "2026-12-23T12:33:51",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "score": 216,
+      "by": "cromka",
+      "time": "2026-12-23T13:19:20",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "score": 48,
+      "by": "sohkamyung",
+      "time": "2026-12-23T12:36:47",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "score": 334,
+      "by": "ma2kx",
+      "time": "2026-12-23T06:27:34",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "score": 363,
+      "by": "fouc",
+      "time": "2026-12-23T08:57:45",
+      "source": "Hacker News"
+    },
+    {
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "score": 298,
+      "by": "BOOSTERHIDROGEN",
+      "time": "2026-12-23T04:44:21",
+      "source": "Hacker News"
+    },
+    {
+      "title": "What Claude 3D Builds produces",
+      "url": "https://compilecad.com/claude-3d-builds",
+      "score": 21,
+      "by": "nallana",
+      "time": "2026-12-23T14:08:29",
+      "source": "Hacker News"
+    },
+    {
+      "title": "C Appreciation: Curl",
+      "url": "https://aartaka.me/curl.html",
+      "score": 56,
+      "by": "todsacerdoti",
+      "time": "2026-12-22T03:05:33",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "score": 230,
+      "by": "doppp",
+      "time": "2026-12-23T07:10:24",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Calgary Compression Challenge",
+      "url": "https://mattmahoney.net/dc/calgary.html",
+      "score": 18,
+      "by": "palaiologos",
+      "time": "2026-12-23T14:32:22",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "score": 110,
+      "by": "SweetSoftPillow",
+      "time": "2026-12-23T11:29:39",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Learn You Galois Fields for Great Good",
+      "url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+      "score": 86,
+      "by": "signa11",
+      "time": "2026-12-22T05:10:47",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Microsoft's 1.4B Buildings",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "score": 152,
+      "by": "marklit",
+      "time": "2026-12-23T07:44:01",
+      "source": "Hacker News"
+    },
+    {
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "score": 167,
+      "by": "leumon",
+      "time": "2026-12-23T14:42:01",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Langlands Lab",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "score": 117,
+      "by": "mathgenius",
+      "time": "2026-12-23T09:36:47",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "score": 720,
+      "by": "brushfoot",
+      "time": "2026-12-23T00:28:03",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 508679,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 508679
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 356013,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 356013
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 327309,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 327309
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 299195,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 299195
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 242825,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 242825
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 218694,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 218694
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 207301,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 207301
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194144,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194144
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 164287,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 164287
+    },
+    {
+      "title": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 145511,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 145511
+    }
+  ]
+}

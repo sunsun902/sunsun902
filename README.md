@@ -1,5 +1,5 @@
 <!-- NEWS_START -->
-# 📰 每日热点汇总 (2026-12-23 16:19:07 UTC)
+# 📰 每日热点汇总 (2026-12-24 16:09:20 UTC)
 
 > 数据来源: Hacker News 热榜 + GitHub 热门仓库
 
@@ -7,21 +7,21 @@
 
 | 排名 | 标题 | ⭐ 热度 | 发布者 |
 |------|------|---------|--------|
-| 1 | [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95...](https://github.com/erfanzar/inferrex) | 130 | erfanzar |
-| 2 | [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) | 1155 | cik |
-| 3 | [Air Force shoots down probable drone suspected of violating ...](https://yle.fi/a/74-20263893) | 54 | robotswantdata |
-| 4 | [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented) | 312 | matheusmoreira |
-| 5 | [The UK Web Archive: continuing our work behind the scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes) | 57 | latein |
-| 6 | [Claude 5.6 kills guaranteed JSON outputs and bills you when ...](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) | 216 | cromka |
-| 7 | [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device) | 48 | sohkamyung |
-| 8 | [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) | 334 | ma2kx |
-| 9 | [Ask HN: Will "AI Safety and Guardrails" ultimately lead us t...](https://news.ycombinator.com/item?id=51020354) | 363 | fouc |
-| 10 | [UTM 5 brings snapshots and disposable VMs to Apple Virtualiz...](https://github.com/utmapp/UTM/releases/tag/v5.0.8) | 298 | BOOSTERHIDROGEN |
-| 11 | [What Claude 3D Builds produces](https://compilecad.com/claude-3d-builds) | 21 | nallana |
-| 12 | [C Appreciation: Curl](https://aartaka.me/curl.html) | 56 | todsacerdoti |
-| 13 | [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/) | 230 | doppp |
-| 14 | [Calgary Compression Challenge](https://mattmahoney.net/dc/calgary.html) | 18 | palaiologos |
-| 15 | [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542) | 110 | SweetSoftPillow |
+| 1 | [Judge Bans Meta Glasses Effective Immediately in the Netherl...](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct) | 966 | Vinnl |
+| 2 | [Jensen Huang says Nvidia will now be a frontier AI model com...](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) | 591 | theanonymousone |
+| 3 | [The Hackintosh Is Back](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) | 45 | trollied |
+| 4 | [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602) | 488 | dkams |
+| 5 | [Loyal Puli 1.5](https://loyal.ai/puli1.5) | 88 | tosh |
+| 6 | [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) | 571 | thrtythreeforty |
+| 7 | [Shellvetica](https://eieio.games/shellvetica/) | 1231 | samwho |
+| 8 | [New technology can diagnose four deadly diseases in an hour ...](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/) | 125 | giuliomagnifico |
+| 9 | [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942) | 196 | mnkypete |
+| 10 | [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its...](https://mackgrenfell.com/berlin-wall) | 114 | mektrik |
+| 11 | [Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best ...](https://news.ycombinator.com/item?id=51039208) | 8 | tabs_and_coffee |
+| 12 | [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a) | 208 | calebj0seph |
+| 13 | [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) | 814 | carnevalem |
+| 14 | [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse) | 24 | vkaku |
+| 15 | [Pontiac Made Just 72 of the Last Great Muscle Car](https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/) | 17 | bryanrasmussen |
 
 ---
 
@@ -29,20 +29,20 @@
 
 | 项目 | 描述 | ⭐ Stars | 语言 |
 |------|------|---------|------|
-| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine eve... | 508679 | TypeScript |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 356013 | Shell |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 327309 | JavaScript |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 299195 | TypeScript |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 242825 | None |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 218694 | JavaScript |
-| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 207301 | TypeScript |
-| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194144 | Rust |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 164287 | Python |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | Ship agent-written code you can trust: r... | 145511 | TypeScript |
+| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine eve... | 509666 | TypeScript |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 356748 | Shell |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 327743 | JavaScript |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 299754 | TypeScript |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 242987 | None |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 219190 | JavaScript |
+| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 210218 | TypeScript |
+| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194121 | Rust |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 164596 | Python |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Ship agent-written code you can trust: r... | 145635 | TypeScript |
 
 <!-- NEWS_END -->
 <!-- COMPANY_SEARCH_START -->
-## 🏢 公司员工追踪 (2026-12-23 16:19:02 UTC)
+## 🏢 公司员工追踪 (2026-12-24 16:09:17 UTC)
 
 ### Google
 

@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-27",
+  "hacker_news": [
+    {
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "score": 279,
+      "by": "quantumauditlab",
+      "time": "2026-12-27T11:10:56",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "score": 59,
+      "by": "rbinv",
+      "time": "2026-12-27T15:01:07",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "score": 62,
+      "by": "_mpn_",
+      "time": "2026-12-27T13:45:12",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "score": 50,
+      "by": "acossta",
+      "time": "2026-12-27T13:29:24",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "score": 232,
+      "by": "hjun1052",
+      "time": "2026-12-27T10:13:54",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "score": 169,
+      "by": "kugurerdem",
+      "time": "2026-12-24T10:27:21",
+      "source": "Hacker News"
+    },
+    {
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+      "score": 103,
+      "by": "bryanrasmussen",
+      "time": "2026-12-27T10:48:46",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "score": 31,
+      "by": "gigatexal",
+      "time": "2026-12-24T12:27:54",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "score": 204,
+      "by": "ksec",
+      "time": "2026-12-27T06:48:48",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "url": "https://news.ycombinator.com/item?id=51073273",
+      "score": 98,
+      "by": "joddystreet",
+      "time": "2026-12-27T12:48:39",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "score": 462,
+      "by": "ndr",
+      "time": "2026-12-26T20:01:22",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "score": 5,
+      "by": "sebastian_z",
+      "time": "2026-12-27T15:05:27",
+      "source": "Hacker News"
+    },
+    {
+      "title": "How Does the P-85 EPiano2 Bark?",
+      "url": "https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark",
+      "score": 7,
+      "by": "surprisetalk",
+      "time": "2026-12-24T12:00:17",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "score": 294,
+      "by": "DeepLogin",
+      "time": "2026-12-27T09:16:39",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "score": 152,
+      "by": "gmays",
+      "time": "2026-12-27T03:47:52",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Rust's LLM policy doesn't work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "score": 9,
+      "by": "sinnsro",
+      "time": "2026-12-27T14:29:52",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Verified optimization for Doppio, a Lean proof checker",
+      "url": "https://leanprover.github.io/doppio/",
+      "score": 16,
+      "by": "matt_d",
+      "time": "2026-12-25T07:53:13",
+      "source": "Hacker News"
+    },
+    {
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "score": 115,
+      "by": "luu",
+      "time": "2026-12-24T09:07:27",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Full Birch and Swinnerton-Dyer Conjecture",
+      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "score": 47,
+      "by": "bananaflag",
+      "time": "2026-12-27T10:10:21",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Unraveling the Iridescence of Bird Feathers",
+      "url": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
+      "score": 18,
+      "by": "1659447091",
+      "time": "2026-12-24T07:08:17",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 512396,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 512396
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 358422,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 358422
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 330196,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 330196
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 301056,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 301056
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 243427,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 243427
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 220403,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 220403
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 216584,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 216584
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194042,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194042
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 165479,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 165479
+    },
+    {
+      "title": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "stars": 147127,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 147127
+    }
+  ]
+}

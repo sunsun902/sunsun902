@@ -1,5 +1,5 @@
 <!-- NEWS_START -->
-# 📰 每日热点汇总 (2026-12-26 15:31:53 UTC)
+# 📰 每日热点汇总 (2026-12-27 15:52:54 UTC)
 
 > 数据来源: Hacker News 热榜 + GitHub 热门仓库
 
@@ -7,21 +7,21 @@
 
 | 排名 | 标题 | ⭐ 热度 | 发布者 |
 |------|------|---------|--------|
-| 1 | [Simpler, Faster, Alternative to Nix](https://namios.dev/#) | 138 | kunnbb |
-| 2 | [We are investigating a security incident affecting the Gem p...](https://status.gem.com) | 20 | jequals5 |
-| 3 | [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen) | 150 | tuct |
-| 4 | [Lost our home in Georgia to eminent domain for a data center](https://twitter.com/Ansleysgarden/status/2135831753877016946) | 168 | paulnpace |
-| 5 | [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) | 1296 | theanonymousone |
-| 6 | [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) | 721 | czottmann |
-| 7 | [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) | 527 | floweronthehill |
-| 8 | [Happy Eyeballs v3 in Firefox](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00) | 123 | doodlesdev |
-| 9 | [Ask HN: Why are phone networks not compromised yet?](https://news.ycombinator.com/item?id=51061126) | 36 | ilumanty |
-| 10 | [StarCraft 2 WannaCry Malware: Map Publishing Disabled](https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305) | 52 | hdjY28 |
-| 11 | [Media maker Maxell cheers 47% boom in CD and DVD sales](https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives) | 27 | Brajeshwar |
-| 12 | [9 Mothers (YC P26) Is Hiring in Austin, TX](https://9mothers.com/careers) | 1 | ukd1 |
-| 13 | [The Bitter Lesson of Biology](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) | 17 | JohnHammersley |
-| 14 | [Glibc cbrt is not monotonic](https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic) | 45 | dankamongmen |
-| 15 | [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/) | 116 | rbanffy |
+| 1 | [New Collision Attacks on SHA-512 (37- and 38-step practical ...](https://eprint.iacr.org/2026/3595) | 279 | quantumauditlab |
+| 2 | [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) | 59 | rbinv |
+| 3 | [Tinyapps.org: catalog of <1.44MB software for Windows and Ma...](https://tinyapps.org/) | 62 | _mpn_ |
+| 4 | [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1%...](https://epoch.ai/data-insights/nvidia-euv-capacity-share) | 50 | acossta |
+| 5 | [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) | 232 | hjun1052 |
+| 6 | [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement) | 169 | kugurerdem |
+| 7 | [He was one of the World's most wanted men. So he bought a we...](https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone) | 103 | bryanrasmussen |
+| 8 | [Tailremote, a WebRTC desktop streaming that fits on a floppy](https://github.com/LewisOrton/tailremote) | 31 | gigatexal |
+| 9 | [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/) | 204 | ksec |
+| 10 | [Ask HN: What is your favorite deep, elegant, or beautiful ex...](https://news.ycombinator.com/item?id=51073273) | 98 | joddystreet |
+| 11 | [Filling arbitrary shapes with non-overlapping procedural flo...](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) | 462 | ndr |
+| 12 | [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html) | 5 | sebastian_z |
+| 13 | [How Does the P-85 EPiano2 Bark?](https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark) | 7 | surprisetalk |
+| 14 | [Japan's word of the year is 'gyurareru', a term for losing y...](https://www.nippon.com/en/articles/-/58275) | 294 | DeepLogin |
+| 15 | [Meta-review identifies what works and what doesn't, to reduc...](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and) | 152 | gmays |
 
 ---
 
@@ -29,20 +29,20 @@
 
 | 项目 | 描述 | ⭐ Stars | 语言 |
 |------|------|---------|------|
-| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine eve... | 511414 | TypeScript |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 357876 | Shell |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 329442 | JavaScript |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 300618 | TypeScript |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 243273 | None |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 219967 | JavaScript |
-| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 214818 | TypeScript |
-| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194066 | Rust |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 165140 | Python |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis... | 146632 | None |
+| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine eve... | 512396 | TypeScript |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 358422 | Shell |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 330196 | JavaScript |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 301056 | TypeScript |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 243427 | None |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 220403 | JavaScript |
+| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 216584 | TypeScript |
+| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194042 | Rust |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 165479 | Python |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis... | 147127 | None |
 
 <!-- NEWS_END -->
 <!-- COMPANY_SEARCH_START -->
-## 🏢 公司员工追踪 (2026-12-26 15:31:49 UTC)
+## 🏢 公司员工追踪 (2026-12-27 15:52:50 UTC)
 
 ### Google
 

@@ -1,5 +1,5 @@
 <!-- NEWS_START -->
-# 📰 每日热点汇总 (2026-12-27 15:52:54 UTC)
+# 📰 每日热点汇总 (2026-12-28 19:47:16 UTC)
 
 > 数据来源: Hacker News 热榜 + GitHub 热门仓库
 
@@ -7,21 +7,21 @@
 
 | 排名 | 标题 | ⭐ 热度 | 发布者 |
 |------|------|---------|--------|
-| 1 | [New Collision Attacks on SHA-512 (37- and 38-step practical ...](https://eprint.iacr.org/2026/3595) | 279 | quantumauditlab |
-| 2 | [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) | 59 | rbinv |
-| 3 | [Tinyapps.org: catalog of <1.44MB software for Windows and Ma...](https://tinyapps.org/) | 62 | _mpn_ |
-| 4 | [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1%...](https://epoch.ai/data-insights/nvidia-euv-capacity-share) | 50 | acossta |
-| 5 | [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) | 232 | hjun1052 |
-| 6 | [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement) | 169 | kugurerdem |
-| 7 | [He was one of the World's most wanted men. So he bought a we...](https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone) | 103 | bryanrasmussen |
-| 8 | [Tailremote, a WebRTC desktop streaming that fits on a floppy](https://github.com/LewisOrton/tailremote) | 31 | gigatexal |
-| 9 | [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/) | 204 | ksec |
-| 10 | [Ask HN: What is your favorite deep, elegant, or beautiful ex...](https://news.ycombinator.com/item?id=51073273) | 98 | joddystreet |
-| 11 | [Filling arbitrary shapes with non-overlapping procedural flo...](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) | 462 | ndr |
-| 12 | [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html) | 5 | sebastian_z |
-| 13 | [How Does the P-85 EPiano2 Bark?](https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark) | 7 | surprisetalk |
-| 14 | [Japan's word of the year is 'gyurareru', a term for losing y...](https://www.nippon.com/en/articles/-/58275) | 294 | DeepLogin |
-| 15 | [Meta-review identifies what works and what doesn't, to reduc...](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and) | 152 | gmays |
+| 1 | [Claymation with Three.js](https://github.com/fournarin/claymation) | 331 | _doctor_love |
+| 2 | [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) | 213 | geerlingguy |
+| 3 | [OpenSSH 10.7](https://www.openssh.org/releasenotes.html) | 417 | hellcow |
+| 4 | [QBasically](https://www.qbasically.com/) | 123 | mysterydip |
+| 5 | [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) | 217 | ersinesen |
+| 6 | [A new A.I. find in a 1968 photo from space: The flash of a n...](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html) | 149 | droidjj |
+| 7 | [Anthropic is stealing researchers' work and banning their ac...](https://twitter.com/centendwiz/status/2137249654743941211) | 1368 | helsinkiandrew |
+| 8 | [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/) | 28 | chmaynard |
+| 9 | [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) | 759 | pavel_lishin |
+| 10 | [I am still not convinced](https://news.ycombinator.com/item?id=51092820) | 14 | Whazzzup |
+| 11 | [What Will Enter the Public Domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) | 8 | ChrisArchitect |
+| 12 | [Geoffrey Hinton wants open weights banned](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban) | 139 | baddash |
+| 13 | [R12288 Coordinates to Die (From the Antikythera Journal)](https://coordinates.antikythera.org/) | 11 | coolerballs |
+| 14 | [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/) | 144 | tiangolo |
+| 15 | [Mistral AI discloses breach, asks users to rotate credential...](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/) | 56 | pluc |
 
 ---
 
@@ -29,20 +29,20 @@
 
 | 项目 | 描述 | ⭐ Stars | 语言 |
 |------|------|---------|------|
-| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine eve... | 512396 | TypeScript |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 358422 | Shell |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 330196 | JavaScript |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 301056 | TypeScript |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 243427 | None |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 220403 | JavaScript |
-| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 216584 | TypeScript |
-| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194042 | Rust |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 165479 | Python |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis... | 147127 | None |
+| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine eve... | 513927 | TypeScript |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 359307 | Shell |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 330939 | JavaScript |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 301677 | TypeScript |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 243640 | None |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 221082 | JavaScript |
+| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 219736 | TypeScript |
+| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194008 | Rust |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 165955 | Python |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis... | 147830 | None |
 
 <!-- NEWS_END -->
 <!-- COMPANY_SEARCH_START -->
-## 🏢 公司员工追踪 (2026-12-27 15:52:50 UTC)
+## 🏢 公司员工追踪 (2026-12-28 19:47:12 UTC)
 
 ### Google
 

@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-28",
+  "hacker_news": [
+    {
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "score": 331,
+      "by": "_doctor_love",
+      "time": "2026-12-28T16:52:49",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "score": 213,
+      "by": "geerlingguy",
+      "time": "2026-12-28T17:00:54",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "score": 417,
+      "by": "hellcow",
+      "time": "2026-12-28T13:41:43",
+      "source": "Hacker News"
+    },
+    {
+      "title": "QBasically",
+      "url": "https://www.qbasically.com/",
+      "score": 123,
+      "by": "mysterydip",
+      "time": "2026-12-28T15:40:59",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "score": 217,
+      "by": "ersinesen",
+      "time": "2026-12-28T13:07:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "score": 149,
+      "by": "droidjj",
+      "time": "2026-12-24T12:23:51",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "score": 1368,
+      "by": "helsinkiandrew",
+      "time": "2026-12-28T12:36:17",
+      "source": "Hacker News"
+    },
+    {
+      "title": "File descriptors with strings attached",
+      "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+      "score": 28,
+      "by": "chmaynard",
+      "time": "2026-12-28T17:03:47",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "score": 759,
+      "by": "pavel_lishin",
+      "time": "2026-12-28T02:59:06",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I am still not convinced",
+      "url": "https://news.ycombinator.com/item?id=51092820",
+      "score": 14,
+      "by": "Whazzzup",
+      "time": "2026-12-28T19:28:44",
+      "source": "Hacker News"
+    },
+    {
+      "title": "What Will Enter the Public Domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "score": 8,
+      "by": "ChrisArchitect",
+      "time": "2026-12-28T19:39:32",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Geoffrey Hinton wants open weights banned",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "score": 139,
+      "by": "baddash",
+      "time": "2026-12-28T16:47:41",
+      "source": "Hacker News"
+    },
+    {
+      "title": "R12288 Coordinates to Die (From the Antikythera Journal)",
+      "url": "https://coordinates.antikythera.org/",
+      "score": 11,
+      "by": "coolerballs",
+      "time": "2026-12-26T21:24:07",
+      "source": "Hacker News"
+    },
+    {
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "score": 144,
+      "by": "tiangolo",
+      "time": "2026-12-28T12:43:26",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "score": 56,
+      "by": "pluc",
+      "time": "2026-12-28T18:06:20",
+      "source": "Hacker News"
+    },
+    {
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "score": 578,
+      "by": "flexie",
+      "time": "2026-12-28T07:39:31",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Why is everyone excited to be unemployed?",
+      "url": "https://foal.neocities.org/post/llm_programming",
+      "score": 39,
+      "by": "iaaan",
+      "time": "2026-12-28T18:39:27",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+      "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+      "score": 34,
+      "by": "Kerrick",
+      "time": "2026-12-25T23:54:59",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 2483,
+      "by": "stefan_",
+      "time": "2026-12-28T02:32:15",
+      "source": "Hacker News"
+    },
+    {
+      "title": "NetHack 5.0.1",
+      "url": "https://www.nethack.org/common/index.html",
+      "score": 188,
+      "by": "paraiuspau",
+      "time": "2026-12-28T09:21:31",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 513927,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 513927
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 359307,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 359307
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 330939,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 330939
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 301677,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 301677
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 243640,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 243640
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 221082,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 221082
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 219736,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 219736
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194008,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194008
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 165955,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 165955
+    },
+    {
+      "title": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "stars": 147830,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 147830
+    }
+  ]
+}

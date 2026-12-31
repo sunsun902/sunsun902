@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-31",
+  "hacker_news": [
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "score": 516,
+      "by": "ff00rr",
+      "time": "2026-12-31T15:01:25",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "score": 1075,
+      "by": "jacquesm",
+      "time": "2026-12-31T08:50:46",
+      "source": "Hacker News"
+    },
+    {
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "score": 110,
+      "by": "nwcs",
+      "time": "2026-12-31T14:04:36",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "score": 74,
+      "by": "ndr",
+      "time": "2026-12-31T14:58:42",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "score": 45,
+      "by": "bookofjoe",
+      "time": "2026-12-29T13:33:18",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "score": 159,
+      "by": "mfrw",
+      "time": "2026-12-31T12:15:39",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "score": 448,
+      "by": "pranshuchittora",
+      "time": "2026-12-31T10:11:24",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/",
+      "score": 59,
+      "by": "knz42",
+      "time": "2026-12-31T14:51:14",
+      "source": "Hacker News"
+    },
+    {
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "score": 114,
+      "by": "cainxinth",
+      "time": "2026-12-31T14:48:13",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Maybe We're All a Bit Liable?",
+      "url": "https://leejo.github.io/2026/12/31/liability/",
+      "score": 70,
+      "by": "leejo",
+      "time": "2026-12-31T13:07:42",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "score": 7,
+      "by": "SJMG",
+      "time": "2026-12-31T16:39:45",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "score": 191,
+      "by": "_ZeD_",
+      "time": "2026-12-31T07:49:12",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Unrequested \"safety\" changes by Claude",
+      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+      "score": 28,
+      "by": "Alifatisk",
+      "time": "2026-12-31T13:49:01",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "score": 87,
+      "by": "saltysalt",
+      "time": "2026-12-31T15:09:24",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Goodbye EC-256",
+      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "score": 45,
+      "by": "speckx",
+      "time": "2026-12-31T12:59:39",
+      "source": "Hacker News"
+    },
+    {
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/",
+      "score": 92,
+      "by": "ghuntley",
+      "time": "2026-12-31T13:55:13",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "score": 45,
+      "by": "zdw",
+      "time": "2026-12-29T15:18:35",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "score": 662,
+      "by": "jacobedawson",
+      "time": "2026-12-30T22:47:32",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep",
+      "score": 143,
+      "by": "sunmodza",
+      "time": "2026-12-31T07:55:34",
+      "source": "Hacker News"
+    },
+    {
+      "title": "ARTEX attacks and how to stop them",
+      "url": "https://stopartex.com/ttps",
+      "score": 124,
+      "by": "charlieekelly",
+      "time": "2026-12-31T09:42:04",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 518137,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 518137
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 363352,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 363352
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 332580,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 332580
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 303322,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 303322
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 244277,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 244277
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 227982,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 227982
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 223115,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 223115
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194030,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194030
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 167477,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 167477
+    },
+    {
+      "title": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "stars": 149806,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 149806
+    }
+  ]
+}

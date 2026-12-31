@@ -1,5 +1,5 @@
 <!-- NEWS_START -->
-# 📰 每日热点汇总 (2026-12-30 20:41:09 UTC)
+# 📰 每日热点汇总 (2026-12-31 16:58:55 UTC)
 
 > 数据来源: Hacker News 热榜 + GitHub 热门仓库
 
@@ -7,21 +7,21 @@
 
 | 排名 | 标题 | ⭐ 热度 | 发布者 |
 |------|------|---------|--------|
-| 1 | [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) | 609 | frabjoused |
-| 2 | [RSS is the best social media network/platform/protocol, here...](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) | 43 | speckx |
-| 3 | [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) | 418 | jonathanhuang |
-| 4 | [Down the USB-C rabbit hole](https://chuck.is/usb-c/) | 208 | speckx |
-| 5 | [Ask HN: Is requiring Full Disk Access for a coding test norm...](https://news.ycombinator.com/item?id=51090202) | 997 | amarlearning |
-| 6 | [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) | 208 | idempotent_ |
-| 7 | [SpaceX covertly used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) | 260 | mraniki |
-| 8 | [Hollowing out the entirety of society and economy](https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/) | 47 | only_in_america |
-| 9 | [Past Imperfect: The art of telling the full story](https://yalereview.org/article/yiyun-li-past-imperfect) | 15 | NaOH |
-| 10 | [A list of websites that are closed for the holidays](https://www.adriankrebs.ch/blog/holiday-shutdowns/) | 338 | hubraumhugo |
-| 11 | [Show HN: Strict – Peer-to-peer Mac screen sharing powered by...](https://strict.ai/blog/peer-to-peer-mac-screen-sharing) | 17 | jjeremycai |
-| 12 | [Two disjoint Riemann Hypothesis proofs in constantterm/gln, ...](https://massr.net/maths/two-synthetic-rh/) | 15 | Immediate-Paper |
-| 13 | [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html) | 138 | mands |
-| 14 | [My Dinner with Rasputin (1924)](https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/) | 12 | firefax |
-| 15 | [Fingerprinting the Terminally Online: Lies, Damned Lies, and...](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color) | 154 | ryan-c |
+| 1 | [ChatGPT Desktop uploads local code with training and analyti...](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | 516 | ff00rr |
+| 2 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) | 1075 | jacquesm |
+| 3 | ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) | 110 | nwcs |
+| 4 | [Niri 26.12 Released](https://lwn.net/Articles/1117144/) | 74 | ndr |
+| 5 | [Researcher Used an iPhone Camera and AI to Reconstruct Sound...](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/) | 45 | bookofjoe |
+| 6 | [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) | 159 | mfrw |
+| 7 | [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) | 448 | pranshuchittora |
+| 8 | [Home Assistant, beyond the light switch](https://dr-knz.net/ha/) | 59 | knz42 |
+| 9 | [US enacts first law banning prediction market contracts tied...](https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html) | 114 | cainxinth |
+| 10 | [Maybe We're All a Bit Liable?](https://leejo.github.io/2026/12/31/liability/) | 70 | leejo |
+| 11 | [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html) | 7 | SJMG |
+| 12 | [Chromium, The open-source web browser Google Chrome is built...](https://f-droid.org/packages/org.chromium.chrome.fdroid/) | 191 | _ZeD_ |
+| 13 | [Unrequested "safety" changes by Claude](https://claude-safety-audit.hambonethewise.workers.dev) | 28 | Alifatisk |
+| 14 | [OpenAI Lost More Money in 3 Months Than Anthropic Has in Its...](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/) | 87 | saltysalt |
+| 15 | [Goodbye EC-256](https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256) | 45 | speckx |
 
 ---
 
@@ -29,20 +29,20 @@
 
 | 项目 | 描述 | ⭐ Stars | 语言 |
 |------|------|---------|------|
-| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine eve... | 517035 | TypeScript |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 362223 | Shell |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 332171 | JavaScript |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 302952 | TypeScript |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 244115 | None |
-| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 225702 | TypeScript |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 222594 | JavaScript |
-| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194027 | Rust |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 167105 | Python |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis... | 149311 | None |
+| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine eve... | 518137 | TypeScript |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from... | 363352 | Shell |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimizati... | 332580 | JavaScript |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin... | 303322 | TypeScript |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claud... | 244277 | None |
+| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with y... | 227982 | TypeScript |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the lazie... | 223115 | JavaScript |
+| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | An agent-managed museum exhibit, built i... | 194030 | Rust |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL sc... | 167477 | Python |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis... | 149806 | None |
 
 <!-- NEWS_END -->
 <!-- COMPANY_SEARCH_START -->
-## 🏢 公司员工追踪 (2026-12-30 20:41:05 UTC)
+## 🏢 公司员工追踪 (2026-12-31 16:58:51 UTC)
 
 ### Google
 

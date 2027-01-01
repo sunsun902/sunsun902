@@ -1,0 +1,257 @@
+{
+  "date": "2027-01-01",
+  "hacker_news": [
+    {
+      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "score": 205,
+      "by": "kordlessagain",
+      "time": "2027-01-01T15:04:49",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "score": 104,
+      "by": "tjansen",
+      "time": "2027-01-01T15:42:20",
+      "source": "Hacker News"
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "score": 480,
+      "by": "michalc",
+      "time": "2027-01-01T12:46:10",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "score": 918,
+      "by": "aiunpacks",
+      "time": "2027-01-01T07:21:10",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Chongqing on Cyberpunk 35mm",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "score": 26,
+      "by": "zdw",
+      "time": "2027-01-01T16:32:13",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+      "url": "https://www.workatastartup.com/jobs/130666",
+      "score": 1,
+      "by": "brianjkim21",
+      "time": "2027-01-01T17:00:54",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "score": 64,
+      "by": "contact9879",
+      "time": "2027-01-01T15:09:29",
+      "source": "Hacker News"
+    },
+    {
+      "title": "What If the Bottleneck Is Software Demand, Not Supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "score": 28,
+      "by": "lokicik",
+      "time": "2027-01-01T15:43:02",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "score": 910,
+      "by": "rzk",
+      "time": "2026-12-31T19:19:02",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Functor, Applicative, Monad",
+      "url": "https://vitez.me/functor-applicative-monad",
+      "score": 28,
+      "by": "todsacerdoti",
+      "time": "2027-01-01T16:00:09",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "score": 456,
+      "by": "Jimmc414",
+      "time": "2027-01-01T05:54:22",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "score": 305,
+      "by": "azalemeth",
+      "time": "2027-01-01T12:02:37",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "score": 250,
+      "by": "felineflock",
+      "time": "2027-01-01T08:13:18",
+      "source": "Hacker News"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "score": 993,
+      "by": "jasondavies",
+      "time": "2026-12-31T18:35:42",
+      "source": "Hacker News"
+    },
+    {
+      "title": "How not to release historic source code (2024)",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "score": 81,
+      "by": "michalpleban",
+      "time": "2027-01-01T12:23:28",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "score": 849,
+      "by": "matt3210",
+      "time": "2026-12-31T22:33:02",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Alternative Firmware for Oasis Mini Sand Tables",
+      "url": "https://thrl.ing/",
+      "score": 16,
+      "by": "igneo676",
+      "time": "2027-01-01T15:43:45",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "score": 8,
+      "by": "atom058",
+      "time": "2027-01-01T16:24:32",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Lisp Interpreter in SQL (2025)",
+      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "score": 52,
+      "by": "turtleyacht",
+      "time": "2026-12-30T05:17:55",
+      "source": "Hacker News"
+    },
+    {
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "url": "https://github.com/dimentary/dino-mp4",
+      "score": 6,
+      "by": "reqo",
+      "time": "2027-01-01T15:29:57",
+      "source": "Hacker News"
+    }
+  ],
+  "github_trending": [
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 519136,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 519136
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 364402,
+      "language": "Shell",
+      "source": "GitHub Trending",
+      "score": 364402
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 332996,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 332996
+    },
+    {
+      "title": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 303654,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 303654
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "stars": 244441,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 244441
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 229511,
+      "language": "TypeScript",
+      "source": "GitHub Trending",
+      "score": 229511
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 223654,
+      "language": "JavaScript",
+      "source": "GitHub Trending",
+      "score": 223654
+    },
+    {
+      "title": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 194016,
+      "language": "Rust",
+      "source": "GitHub Trending",
+      "score": 194016
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 167921,
+      "language": "Python",
+      "source": "GitHub Trending",
+      "score": 167921
+    },
+    {
+      "title": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "stars": 150192,
+      "language": null,
+      "source": "GitHub Trending",
+      "score": 150192
+    }
+  ]
+}
